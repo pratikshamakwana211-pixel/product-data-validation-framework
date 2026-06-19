@@ -1,0 +1,1216 @@
+ProductCode,ProductName,Category,PackagingType,ClaimTag,ListedPriceINR,CodingDate,CodedBy,ReviewStatus
+PRD40000,Greek Yogurt 400g,Food & Beverage,Spray Bottle,Sulfate Free,828.62,2025-10-13,Analyst_C,Validated
+PRD40001,Oats Breakfast Cereal 500g,Food & Beverage,Bottle,Gluten Free,6027.39,2025-02-09,Analyst_C,Validated
+PRD40002,Fabric Softener 1L,Home Care,Bottle,Gluten Free,1165.76,2025-04-26,Analyst_A,Validated
+PRD40003,Protein Bar 60g,Baby Care,Sachet,Vegan,1030.76,2025-08-17,Analyst_B,Validated
+PRD40004,Air Freshener Spray 300ml,Home Care,Spray Bottle,Eco-Friendly Packaging,369.37,2025-05-19,Analyst_A,Validated
+PRD40005,Dishwashing Liquid 750ml,Home Care,Tube,Eco-Friendly Packaging,7297.43,2025-03-22,Analyst_C,Pending Review
+PRD40006,Hydrating Face Wash 100ml,Baby Care,Bottle,Gluten Free,736.43,2025-05-28,Analyst_B,Validated
+PRD40007,Air Freshener Spray 300ml,Home Care,Spray Bottle,Sulfate Free,73.41,2025-08-02,Analyst_C,Pending Review
+PRD40008,Instant Noodles 70g,Food & Beverage,Box,No Added Sugar,365.3,2025-05-31,Analyst_C,Validated
+PRD40009,Baby Wipes 80ct,Baby Care,Bottle,Organic,812.2,2025-09-03,Analyst_A,Validated
+PRD40010,Oats Breakfast Cereal 500g,Food & Beverage,Sachet,Gluten Free,161.64,2025-08-04,Analyst_B,Pending Review
+PRD40011,Dishwashing Liquid 750ml,Home Care,Box,Eco-Friendly Packaging,87.8,2025-08-30,Analyst_B,Validated
+PRD40012,Dishwashing Liquid 750ml,Home Care,Tube,Organic,480.98,2025-08-20,Analyst_B,Validated
+PRD40013,Protein Bar 60g,Health & Wellness,Box,Gluten Free,683.01,2025-03-14,Analyst_A,Validated
+PRD40014,Hydrating Face Wash 100ml,Personal Care,Bottle,Paraben Free,667.69,2025-05-10,Analyst_B,Validated
+PRD40015,Herbal Soap 75g,Personal Care,Sachet,100% Natural,190.46,2025-01-06,Analyst_C,Validated
+PRD40016,Dishwashing Liquid 750ml,Home Care,Spray Bottle,Vegan,214.99,2025-10-22,Analyst_D,Pending Review
+PRD40017,Air Freshener Spray 300ml,Home Care,Pouch,Eco-Friendly Packaging,889.78,2025-07-21,Analyst_B,Validated
+PRD40018,Oats Breakfast Cereal 500g,Food & Beverage,Can,None Listed,461.44,2025-08-20,Analyst_D,Validated
+PRD40019,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,Dermatologically Tested,951.56,2025-03-10,Analyst_B,Validated
+PRD40020,Body Lotion 200ml,Personal Care,Spray Bottle,None Listed,1113.14,2025-02-11,Analyst_A,Validated
+PRD40021,Air Freshener Spray 300ml,Home Care,Sachet,100% Natural,633.73,2025-02-03,Analyst_D,Validated
+PRD40022,Body Lotion 200ml,Personal Care,Tube,None Listed,401.87,2025-04-11,Analyst_B,Pending Review
+PRD40023,Oats Breakfast Cereal 500g,Food & Beverage,Tube,None Listed,112.72,2025-05-29,Analyst_D,Validated
+PRD40024,Hydrating Face Wash 100ml,Personal Care,Pouch,Organic,431.65,2025-02-07,Analyst_C,Validated
+PRD40025,Whitening Toothpaste 80g,Personal Care,Tube,Sulfate Free,273.63,2025-01-17,Analyst_C,Validated
+PRD40026,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,None Listed,470.08,2025-08-13,Analyst_D,Flagged
+PRD40027,Body Lotion 200ml,Baby Care,Jar,Organic,346.16,2025-09-11,Analyst_B,Flagged
+PRD40028,Herbal Soap 75g,Personal Care,Tube,Gluten Free,499.03,2025-02-08,Analyst_B,Flagged
+PRD40029,Premium Basmati Rice 5kg,Food & Beverage,Box,Eco-Friendly Packaging,302.82,2025-06-03,Analyst_B,Validated
+PRD40030,Air Freshener Spray 300ml,Home Care,Jar,Gluten Free,723.1,2025-07-16,Analyst_A,Validated
+PRD40031,Whitening Toothpaste 80g,Personal Care,Box,Vegan,456.83,2025-01-12,Analyst_C,Validated
+PRD40032,Whitening Toothpaste 80g,Personal Care,Can,None Listed,7505.92,2025-03-11,Analyst_C,Validated
+PRD40033,Body Lotion 200ml,Personal Care,Pouch,Eco-Friendly Packaging,630.09,2025-03-30,Analyst_B,Validated
+PRD40034,Fabric Softener 1L,Home Care,Sachet,No Added Sugar,913.63,2025-01-02,Analyst_D,Pending Review
+PRD40035,Hand Sanitizer Gel 100ml,Health & Wellness,Can,Dermatologically Tested,330.09,2025-04-11,Analyst_A,Pending Review
+PRD40036,Protein Bar 60g,Health & Wellness,Spray Bottle,No Added Sugar,766.11,2025-09-24,Analyst_B,Validated
+PRD40037,Oats Breakfast Cereal 500g,Food & Beverage,Tube,Paraben Free,457.59,2025-07-26,Analyst_C,Flagged
+PRD40038,Hydrating Face Wash 100ml,Baby Care,Can,None Listed,523.97,2025-01-08,Analyst_A,Validated
+PRD40039,Fabric Softener 1L,Home Care,Tube,None Listed,528.63,2025-08-22,Analyst_D,Validated
+PRD40040,Herbal Soap 75g,Personal Care,Spray Bottle,100% Natural,88.49,2025-06-24,Analyst_A,Validated
+PRD40041,Air Freshener Spray 300ml,Home Care,Sachet,100% Natural,1175.43,2025-10-03,Analyst_D,Pending Review
+PRD40042,Fabric Softener 1L,Home Care,Pouch,None Listed,279.57,2025-01-25,Analyst_A,Validated
+PRD40043,Whitening Toothpaste 80g,Personal Care,Can,Paraben Free,701.62,2025-04-10,Analyst_D,Validated
+PRD40044,Multi-Surface Cleaner 500ml,Home Care,Box,Vegan,82.5,2025-09-01,Analyst_D,Validated
+PRD40045,Instant Noodles 70g,Food & Beverage,Can,Gluten Free,1063.76,2025-06-02,Analyst_B,Validated
+PRD40046,Body Lotion 200ml,Personal Care,Sachet,None Listed,718.83,2025-05-17,Analyst_A,Validated
+PRD40047,Green Tea Bags 25ct,Food & Beverage,Bottle,None Listed,7012.69,2025-05-10,Analyst_B,Validated
+PRD40048,Sunscreen SPF50 50ml,Personal Care,Tube,None Listed,484.97,2025-07-01,Analyst_B,Validated
+PRD40049,Herbal Soap 75g,Personal Care,Bottle,Dermatologically Tested,910.32,2025-01-07,Analyst_C,Validated
+PRD40050,Cold Pressed Coconut Oil 500ml,Food & Beverage,Sachet,Eco-Friendly Packaging,218.17,2025-01-05,Analyst_D,Validated
+PRD40051,Instant Noodles 70g,Baby Care,Can,Paraben Free,1155.68,2025-05-07,Analyst_A,Validated
+PRD40052,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,No Added Sugar,466.62,2025-02-07,Analyst_A,Validated
+PRD40053,Energy Drink 250ml,Food & Beverage,Jar,Gluten Free,301.45,2025-01-01,Analyst_A,Validated
+PRD40054,Multi-Surface Cleaner 500ml,Home Care,Sachet,Paraben Free,855.7,2025-08-04,Analyst_C,Validated
+PRD40055,Hand Sanitizer Gel 100ml,Health & Wellness,Pouch,Dermatologically Tested,411.69,2025-10-04,Analyst_B,Validated
+PRD40056,Multi-Surface Cleaner 500ml,Home Care,Sachet,Paraben Free,512.04,2025-04-20,Analyst_A,Validated
+PRD40057,Sunscreen SPF50 50ml,Personal Care,Box,Cruelty Free,1090.47,2025-09-26,Analyst_C,Validated
+PRD40058,Greek Yogurt 400g,Food & Beverage,Sachet,Organic,380.21,2025-01-11,Analyst_B,Validated
+PRD40059,Dishwashing Liquid 750ml,Home Care,Pouch,Paraben Free,592.17,2025-05-10,Analyst_D,Pending Review
+PRD40060,Greek Yogurt 400g,Baby Care,Pouch,None Listed,803.27,2025-10-20,Analyst_D,Validated
+PRD40061,Hydrating Face Wash 100ml,Personal Care,Pouch,Dermatologically Tested,312.93,2025-02-02,Analyst_B,Pending Review
+PRD40062,Air Freshener Spray 300ml,Home Care,Pouch,None Listed,257.57,2025-06-19,Analyst_D,Validated
+PRD40063,Anti-Dandruff Shampoo 340ml,Personal Care,Bottle,Vegan,301.24,2025-01-18,Analyst_A,Validated
+PRD40064,Protein Bar 60g,Health & Wellness,Spray Bottle,No Added Sugar,944.91,2025-10-20,Analyst_A,Pending Review
+PRD40065,Herbal Soap 75g,Personal Care,Spray Bottle,Dermatologically Tested,899.28,2025-02-12,Analyst_D,Validated
+PRD40066,Sunscreen SPF50 50ml,Personal Care,Pouch,Eco-Friendly Packaging,953.93,2025-03-09,Analyst_D,Flagged
+PRD40067,Fabric Softener 1L,Home Care,Bottle,Paraben Free,1014.18,2025-06-16,Analyst_A,Validated
+PRD40068,Anti-Dandruff Shampoo 340ml,Health & Wellness,Pouch,Gluten Free,55.35,2025-02-01,Analyst_C,Validated
+PRD40069,Energy Drink 250ml,Food & Beverage,Can,Gluten Free,144.69,2025-08-24,Analyst_A,Validated
+PRD40070,Premium Basmati Rice 5kg,Health & Wellness,Box,Eco-Friendly Packaging,1193.98,2025-01-27,Analyst_D,Flagged
+PRD40071,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,100% Natural,484.37,2025-07-09,Analyst_A,Validated
+PRD40072,Air Freshener Spray 300ml,Home Care,Can,None Listed,1156.86,2025-05-05,Analyst_D,Validated
+PRD40073,Instant Noodles 70g,Food & Beverage,Box,Cruelty Free,1001.72,2025-10-12,Analyst_D,Validated
+PRD40074,Whitening Toothpaste 80g,Personal Care,Bottle,Sulfate Free,1114.34,2025-08-28,Analyst_A,Validated
+PRD40075,Multi-Surface Cleaner 500ml,Home Care,Pouch,Dermatologically Tested,1059.57,2025-09-08,Analyst_C,Validated
+PRD40076,Greek Yogurt 400g,Food & Beverage,Tube,100% Natural,244.78,2025-08-12,Analyst_C,Validated
+PRD40077,Air Freshener Spray 300ml,Home Care,Jar,No Added Sugar,645.48,2025-08-14,Analyst_C,Validated
+PRD40078,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Cruelty Free,260.89,2025-05-05,Analyst_B,Validated
+PRD40079,Green Tea Bags 25ct,Food & Beverage,Pouch,Dermatologically Tested,927.98,2025-01-12,Analyst_B,Validated
+PRD40080,Hydrating Face Wash 100ml,Personal Care,Can,None Listed,1005.22,2025-10-08,Analyst_B,Validated
+PRD40081,Dishwashing Liquid 750ml,Home Care,Box,Dermatologically Tested,580.04,2025-09-10,Analyst_B,Validated
+PRD40082,Cold Pressed Coconut Oil 500ml,Food & Beverage,Jar,Vegan,654.06,2025-02-12,Analyst_D,Pending Review
+PRD40083,Body Lotion 200ml,Personal Care,Can,Organic,81.29,2025-03-01,Analyst_A,Validated
+PRD40084,Multi-Surface Cleaner 500ml,Home Care,Pouch,None Listed,1170.8,2025-08-25,Analyst_B,Validated
+PRD40085,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,Paraben Free,210.75,2025-09-29,Analyst_B,Validated
+PRD40086,Dishwashing Liquid 750ml,Home Care,Jar,Dermatologically Tested,6981.25,2025-05-15,Analyst_B,Flagged
+PRD40087,Hand Sanitizer Gel 100ml,Health & Wellness,Spray Bottle,100% Natural,139.2,2025-01-09,Analyst_D,Validated
+PRD40088,Instant Noodles 70g,Food & Beverage,Can,Gluten Free,9738.14,2025-03-18,Analyst_B,Validated
+PRD40089,Green Tea Bags 25ct,Food & Beverage,Can,Organic,228.22,2025-01-04,Analyst_D,Validated
+PRD40090,Hand Sanitizer Gel 100ml,Health & Wellness,Sachet,None Listed,853.14,2025-03-14,Analyst_B,Validated
+PRD40091,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,Dermatologically Tested,395.27,2025-02-15,Analyst_D,Validated
+PRD40092,Oats Breakfast Cereal 500g,Food & Beverage,Pouch,Sulfate Free,494.26,2025-09-04,Analyst_A,Validated
+PRD40093,Fabric Softener 1L,Home Care,Bottle,Sulfate Free,718.67,2025-02-04,Analyst_D,Validated
+PRD40094,Multi-Surface Cleaner 500ml,Home Care,Box,None Listed,398.59,2025-01-04,Analyst_A,Validated
+PRD40095,Energy Drink 250ml,Food & Beverage,Bottle,Sulfate Free,805.02,2025-03-13,Analyst_C,Validated
+PRD40096,Hydrating Face Wash 100ml,Personal Care,Pouch,100% Natural,1075.5,2025-04-22,Analyst_D,Validated
+PRD40097,Instant Noodles 70g,Food & Beverage,Bottle,Eco-Friendly Packaging,1139.61,2025-04-06,Analyst_A,Validated
+PRD40098,Baby Wipes 80ct,Baby Care,Tube,Eco-Friendly Packaging,1145.43,2025-02-04,Analyst_C,Validated
+PRD40099,Instant Noodles 70g,Food & Beverage,Can,Sulfate Free,287.9,2025-10-27,Analyst_C,Validated
+PRD40100,Body Lotion 200ml,Personal Care,Spray Bottle,Dermatologically Tested,832.3,2025-07-06,Analyst_A,Validated
+PRD40101,Herbal Soap 75g,Personal Care,Can,None Listed,200.1,2025-02-28,Analyst_C,Validated
+PRD40102,Premium Basmati Rice 5kg,Food & Beverage,Spray Bottle,Eco-Friendly Packaging,301.52,2025-07-23,Analyst_C,Validated
+PRD40103,Greek Yogurt 400g,Food & Beverage,Spray Bottle,Cruelty Free,1006.48,2025-01-23,Analyst_C,Validated
+PRD40104,Energy Drink 250ml,Food & Beverage,Tube,None Listed,519.06,2025-03-15,Analyst_A,Validated
+PRD40105,Sunscreen SPF50 50ml,Personal Care,Jar,No Added Sugar,1077.42,2025-03-05,Analyst_C,Validated
+PRD40106,Greek Yogurt 400g,Food & Beverage,Jar,No Added Sugar,1081.81,2025-05-12,Analyst_D,Validated
+PRD40107,Green Tea Bags 25ct,Personal Care,Pouch,Organic,972.68,2025-04-17,Analyst_C,Validated
+PRD40108,Multi-Surface Cleaner 500ml,Home Care,Sachet,None Listed,319.71,2025-10-27,Analyst_B,Validated
+PRD40109,Sunscreen SPF50 50ml,Personal Care,Spray Bottle,Paraben Free,462.26,2025-06-04,Analyst_D,Validated
+PRD40110,Baby Wipes 80ct,Baby Care,Sachet,Organic,149.67,2025-03-24,Analyst_C,Pending Review
+PRD40111,Instant Noodles 70g,Food & Beverage,Box,Sulfate Free,1038.8,2025-01-18,Analyst_D,Validated
+PRD40112,Whitening Toothpaste 80g,Personal Care,Spray Bottle,None Listed,622.28,2025-08-11,Analyst_D,Validated
+PRD40113,Herbal Soap 75g,Personal Care,Tube,None Listed,1184.38,2025-01-03,Analyst_C,Validated
+PRD40114,Body Lotion 200ml,Personal Care,Tube,None Listed,454.11,2025-10-26,Analyst_B,Validated
+PRD40115,Protein Bar 60g,Health & Wellness,Tube,100% Natural,284.77,2025-08-06,Analyst_C,Validated
+PRD40116,Greek Yogurt 400g,Food & Beverage,Tube,100% Natural,586.44,2025-10-08,Analyst_A,Validated
+PRD40117,Multi-Surface Cleaner 500ml,Home Care,Pouch,No Added Sugar,1002.86,2025-04-20,Analyst_C,Validated
+PRD40118,Oats Breakfast Cereal 500g,Food & Beverage,Tube,Gluten Free,592.78,2025-01-27,Analyst_D,Flagged
+PRD40119,Sunscreen SPF50 50ml,Personal Care,Sachet,Gluten Free,988.81,2025-04-27,Analyst_D,Validated
+PRD40120,Dishwashing Liquid 750ml,Home Care,Sachet,100% Natural,388.96,2025-05-09,Analyst_D,Validated
+PRD40121,Body Lotion 200ml,Personal Care,Box,100% Natural,408.54,2025-05-22,Analyst_A,Validated
+PRD40122,Fabric Softener 1L,Home Care,Bottle,100% Natural,350.33,2025-02-04,Analyst_C,Validated
+PRD40123,Greek Yogurt 400g,Food & Beverage,Can,Gluten Free,509.7,2025-07-06,Analyst_D,Validated
+PRD40124,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,100% Natural,1194.23,2025-01-28,Analyst_D,Validated
+PRD40125,Air Freshener Spray 300ml,Home Care,Box,100% Natural,862.89,2025-05-13,Analyst_D,Validated
+PRD40126,Herbal Soap 75g,Personal Care,Can,Vegan,345.16,2025-01-02,Analyst_A,Validated
+PRD40127,Premium Basmati Rice 5kg,Food & Beverage,Spray Bottle,Gluten Free,347.56,2025-02-27,Analyst_A,Validated
+PRD40128,Air Freshener Spray 300ml,Home Care,Pouch,Paraben Free,1057.86,2025-07-06,Analyst_C,Validated
+PRD40129,Sunscreen SPF50 50ml,Personal Care,Bottle,None Listed,5330.88,2025-06-11,Analyst_A,Validated
+PRD40130,Protein Bar 60g,Health & Wellness,Box,Gluten Free,691.32,2025-04-27,Analyst_A,Validated
+PRD40131,Energy Drink 250ml,Food & Beverage,Bottle,Eco-Friendly Packaging,159.99,2025-05-03,Analyst_C,Validated
+PRD40132,Instant Noodles 70g,Food & Beverage,Tube,Gluten Free,454.86,2025-03-27,Analyst_D,Validated
+PRD40133,Body Lotion 200ml,Personal Care,Sachet,Paraben Free,1070.69,2025-07-30,Analyst_A,Validated
+PRD40134,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,Vegan,373.84,2025-01-04,Analyst_A,Pending Review
+PRD40135,Fabric Softener 1L,Home Care,Spray Bottle,100% Natural,1058.79,2025-04-10,Analyst_A,Validated
+PRD40136,Green Tea Bags 25ct,Food & Beverage,Can,Vegan,290.09,2025-01-01,Analyst_D,Pending Review
+PRD40137,Herbal Soap 75g,Personal Care,Can,Dermatologically Tested,57.19,2025-05-11,Analyst_B,Validated
+PRD40138,Body Lotion 200ml,Personal Care,Spray Bottle,None Listed,236.94,2025-09-28,Analyst_C,Validated
+PRD40139,Instant Noodles 70g,Food & Beverage,Box,No Added Sugar,175.65,2025-01-15,Analyst_C,Validated
+PRD40140,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Gluten Free,440.43,2025-01-02,Analyst_A,Validated
+PRD40141,Air Freshener Spray 300ml,Home Care,Box,No Added Sugar,1149.1,2025-06-21,Analyst_B,Validated
+PRD40142,Cold Pressed Coconut Oil 500ml,Food & Beverage,Can,Organic,1011.99,2025-08-23,Analyst_B,Validated
+PRD40143,Energy Drink 250ml,Food & Beverage,Sachet,Eco-Friendly Packaging,316.92,2025-03-02,Analyst_C,Validated
+PRD40144,Protein Bar 60g,Health & Wellness,Box,Paraben Free,1059.57,2025-09-25,Analyst_B,Validated
+PRD40145,Fabric Softener 1L,Home Care,Sachet,Vegan,820.49,2025-10-06,Analyst_A,Validated
+PRD40146,Sunscreen SPF50 50ml,Personal Care,Sachet,None Listed,8979.1,2025-07-04,Analyst_B,Validated
+PRD40147,Hydrating Face Wash 100ml,Personal Care,Box,Cruelty Free,231.59,2025-06-25,Analyst_C,Validated
+PRD40148,Herbal Soap 75g,Personal Care,Pouch,None Listed,731.74,2025-02-13,Analyst_B,Validated
+PRD40149,Whitening Toothpaste 80g,Personal Care,Jar,Eco-Friendly Packaging,8103.18,2025-06-20,Analyst_B,Validated
+PRD40150,Energy Drink 250ml,Food & Beverage,Tube,Dermatologically Tested,398.51,2025-08-24,Analyst_D,Validated
+PRD40151,Hydrating Face Wash 100ml,Personal Care,Bottle,Gluten Free,549.03,2025-06-29,Analyst_C,Validated
+PRD40152,Herbal Soap 75g,Personal Care,Tube,100% Natural,6693.1,2025-09-19,Analyst_A,Validated
+PRD40153,Oats Breakfast Cereal 500g,Food & Beverage,Pouch,None Listed,628.71,2025-01-13,Analyst_A,Pending Review
+PRD40154,Anti-Dandruff Shampoo 340ml,Personal Care,Box,100% Natural,73.78,2025-09-01,Analyst_B,Pending Review
+PRD40155,Dishwashing Liquid 750ml,Home Care,Spray Bottle,Paraben Free,727.91,2025-01-14,Analyst_B,Validated
+PRD40156,Baby Wipes 80ct,Baby Care,Can,Eco-Friendly Packaging,253.77,2025-09-26,Analyst_B,Pending Review
+PRD40157,Baby Wipes 80ct,Baby Care,Box,Eco-Friendly Packaging,551.61,2025-06-09,Analyst_D,Validated
+PRD40158,Body Lotion 200ml,Personal Care,Box,Vegan,1170.62,2025-01-30,Analyst_C,Validated
+PRD40159,Instant Noodles 70g,Food & Beverage,Box,Vegan,279.79,2025-08-27,Analyst_D,Validated
+PRD40160,Instant Noodles 70g,Food & Beverage,Sachet,Sulfate Free,1122.66,2025-07-12,Analyst_A,Validated
+PRD40161,Multi-Surface Cleaner 500ml,Home Care,Pouch,100% Natural,179.24,2025-09-03,Analyst_B,Validated
+PRD40162,Baby Wipes 80ct,Baby Care,Pouch,No Added Sugar,1044.29,2025-07-15,Analyst_A,Validated
+PRD40163,Instant Noodles 70g,Food & Beverage,Spray Bottle,None Listed,510.58,2025-05-09,Analyst_B,Validated
+PRD40164,Hydrating Face Wash 100ml,Personal Care,Box,Dermatologically Tested,596.45,2025-02-27,Analyst_C,Pending Review
+PRD40165,Oats Breakfast Cereal 500g,Food & Beverage,Sachet,Gluten Free,173.31,2025-07-10,Analyst_C,Flagged
+PRD40166,Premium Basmati Rice 5kg,Food & Beverage,Jar,100% Natural,492.37,2025-01-07,Analyst_D,Validated
+PRD40167,Hydrating Face Wash 100ml,Personal Care,Jar,Vegan,958.72,2025-05-08,Analyst_A,Validated
+PRD40168,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,Vegan,494.32,2025-04-04,Analyst_D,Validated
+PRD40169,Oats Breakfast Cereal 500g,Food & Beverage,Sachet,Dermatologically Tested,1089.22,2025-08-26,Analyst_B,Validated
+PRD40170,Energy Drink 250ml,Food & Beverage,Can,Gluten Free,1093.68,2025-10-20,Analyst_D,Validated
+PRD40171,Whitening Toothpaste 80g,Personal Care,Bottle,Vegan,514.27,2025-06-18,Analyst_C,Validated
+PRD40172,Multi-Surface Cleaner 500ml,Home Care,Bottle,Eco-Friendly Packaging,520.41,2025-04-04,Analyst_A,Pending Review
+PRD40173,Protein Bar 60g,Health & Wellness,Pouch,No Added Sugar,249.13,2025-10-15,Analyst_B,Validated
+PRD40174,Greek Yogurt 400g,Food & Beverage,Sachet,Vegan,454.66,2025-10-06,Analyst_D,Validated
+PRD40175,Herbal Soap 75g,Personal Care,Sachet,Dermatologically Tested,985.42,2025-07-15,Analyst_D,Pending Review
+PRD40176,Multi-Surface Cleaner 500ml,Home Care,Bottle,No Added Sugar,782.58,2025-07-27,Analyst_A,Validated
+PRD40177,Whitening Toothpaste 80g,Personal Care,Sachet,Eco-Friendly Packaging,320.0,2025-07-15,Analyst_D,Validated
+PRD40178,Herbal Soap 75g,Personal Care,Tube,Paraben Free,213.88,2025-08-08,Analyst_A,Pending Review
+PRD40179,Baby Wipes 80ct,Baby Care,Bottle,100% Natural,1099.75,2025-08-23,Analyst_B,Validated
+PRD40180,Baby Wipes 80ct,Baby Care,Jar,None Listed,632.79,2025-07-08,Analyst_D,Validated
+PRD40181,Dishwashing Liquid 750ml,Baby Care,Bottle,Sulfate Free,273.95,2025-06-19,Analyst_B,Flagged
+PRD40182,Protein Bar 60g,Health & Wellness,Tube,Gluten Free,203.52,2025-08-20,Analyst_C,Flagged
+PRD40183,Hand Sanitizer Gel 100ml,Health & Wellness,Pouch,Vegan,42.13,2025-05-31,Analyst_B,Validated
+PRD40184,Sunscreen SPF50 50ml,Personal Care,Pouch,Cruelty Free,520.95,2025-01-03,Analyst_C,Flagged
+PRD40185,Cold Pressed Coconut Oil 500ml,Food & Beverage,Can,Dermatologically Tested,793.1,2025-06-17,Analyst_C,Validated
+PRD40186,Green Tea Bags 25ct,Food & Beverage,Pouch,No Added Sugar,562.07,2025-04-14,Analyst_C,Pending Review
+PRD40187,Energy Drink 250ml,Food & Beverage,Can,Sulfate Free,206.78,2025-02-10,Analyst_C,Validated
+PRD40188,Anti-Dandruff Shampoo 340ml,Personal Care,Spray Bottle,Paraben Free,635.07,2025-08-23,Analyst_A,Validated
+PRD40189,Fabric Softener 1L,Home Care,Sachet,Dermatologically Tested,1172.8,2025-09-16,Analyst_D,Validated
+PRD40190,Herbal Soap 75g,Personal Care,Bottle,Gluten Free,551.64,2025-07-12,Analyst_C,Flagged
+PRD40191,Multi-Surface Cleaner 500ml,Home Care,Can,Vegan,373.7,2025-02-17,Analyst_D,Validated
+PRD40192,Greek Yogurt 400g,Food & Beverage,Sachet,Gluten Free,375.47,2025-04-06,Analyst_B,Validated
+PRD40193,Multi-Surface Cleaner 500ml,Home Care,Bottle,Organic,925.73,2025-02-02,Analyst_D,Pending Review
+PRD40194,Hydrating Face Wash 100ml,Personal Care,Tube,Dermatologically Tested,1015.59,2025-02-25,Analyst_A,Flagged
+PRD40195,Anti-Dandruff Shampoo 340ml,Personal Care,Jar,Dermatologically Tested,5286.32,2025-08-27,Analyst_D,Validated
+PRD40196,Air Freshener Spray 300ml,Home Care,Tube,Vegan,765.43,2025-06-03,Analyst_D,Validated
+PRD40197,Baby Wipes 80ct,Personal Care,Can,No Added Sugar,713.18,2025-08-25,Analyst_A,Validated
+PRD40198,Multi-Surface Cleaner 500ml,Home Care,Box,None Listed,518.15,2025-02-27,Analyst_A,Validated
+PRD40199,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Vegan,112.07,2025-09-13,Analyst_C,Validated
+PRD40200,Dishwashing Liquid 750ml,Home Care,Bottle,Paraben Free,149.24,2025-04-02,Analyst_C,Validated
+PRD40201,Sunscreen SPF50 50ml,Personal Care,Pouch,100% Natural,971.24,2025-02-02,Analyst_B,Validated
+PRD40202,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Dermatologically Tested,530.44,2025-03-09,Analyst_B,Validated
+PRD40203,Whitening Toothpaste 80g,Personal Care,Can,None Listed,8088.98,2025-05-30,Analyst_D,Validated
+PRD40204,Air Freshener Spray 300ml,Home Care,Jar,100% Natural,703.53,2025-05-05,Analyst_D,Validated
+PRD40205,Oats Breakfast Cereal 500g,Food & Beverage,Bottle,Organic,1064.22,2025-07-13,Analyst_D,Validated
+PRD40206,Oats Breakfast Cereal 500g,Food & Beverage,Pouch,Sulfate Free,1192.12,2025-05-08,Analyst_D,Validated
+PRD40207,Greek Yogurt 400g,Food & Beverage,Spray Bottle,Vegan,136.3,2025-02-15,Analyst_A,Validated
+PRD40208,Oats Breakfast Cereal 500g,Food & Beverage,Sachet,100% Natural,270.96,2025-10-08,Analyst_B,Validated
+PRD40209,Dishwashing Liquid 750ml,Home Care,Bottle,Sulfate Free,181.92,2025-04-27,Analyst_D,Validated
+PRD40210,Cold Pressed Coconut Oil 500ml,Food & Beverage,Spray Bottle,Dermatologically Tested,113.45,2025-08-14,Analyst_D,Validated
+PRD40211,Baby Wipes 80ct,Baby Care,Tube,Cruelty Free,9694.04,2025-02-08,Analyst_B,Validated
+PRD40212,Oats Breakfast Cereal 500g,Food & Beverage,Box,Dermatologically Tested,1065.67,2025-06-30,Analyst_A,Validated
+PRD40213,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Sulfate Free,475.25,2025-04-20,Analyst_D,Validated
+PRD40214,Sunscreen SPF50 50ml,Personal Care,Can,Organic,275.68,2025-02-12,Analyst_A,Validated
+PRD40215,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Organic,1057.26,2025-07-22,Analyst_C,Validated
+PRD40216,Energy Drink 250ml,Food & Beverage,Jar,Vegan,149.92,2025-03-11,Analyst_B,Validated
+PRD40217,Dishwashing Liquid 750ml,Home Care,Box,Eco-Friendly Packaging,665.99,2025-01-23,Analyst_C,Flagged
+PRD40218,Herbal Soap 75g,Personal Care,Box,None Listed,1079.42,2025-05-16,Analyst_A,Pending Review
+PRD40219,Sunscreen SPF50 50ml,Personal Care,Pouch,None Listed,705.21,2025-08-08,Analyst_A,Validated
+PRD40220,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,Gluten Free,651.44,2025-07-25,Analyst_C,Validated
+PRD40221,Body Lotion 200ml,Personal Care,Sachet,None Listed,676.11,2025-07-19,Analyst_D,Validated
+PRD40222,Energy Drink 250ml,Food & Beverage,Bottle,Eco-Friendly Packaging,373.24,2025-05-18,Analyst_A,Validated
+PRD40223,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Gluten Free,951.18,2025-05-02,Analyst_A,Validated
+PRD40224,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,100% Natural,583.11,2025-08-19,Analyst_A,Validated
+PRD40225,Fabric Softener 1L,Home Care,Jar,None Listed,467.16,2025-03-11,Analyst_B,Pending Review
+PRD40226,Protein Bar 60g,Health & Wellness,Tube,Eco-Friendly Packaging,1193.05,2025-06-06,Analyst_B,Validated
+PRD40227,Instant Noodles 70g,Food & Beverage,Tube,Vegan,1067.54,2025-01-31,Analyst_B,Validated
+PRD40228,Body Lotion 200ml,Personal Care,Box,Sulfate Free,908.47,2025-03-07,Analyst_B,Validated
+PRD40229,Energy Drink 250ml,Food & Beverage,Bottle,Paraben Free,341.85,2025-06-28,Analyst_D,Validated
+PRD40230,Protein Bar 60g,Health & Wellness,Sachet,Paraben Free,460.09,2025-09-28,Analyst_C,Validated
+PRD40231,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,Gluten Free,889.03,2025-09-03,Analyst_A,Validated
+PRD40232,Body Lotion 200ml,Baby Care,Tube,None Listed,152.41,2025-01-11,Analyst_B,Validated
+PRD40233,Multi-Surface Cleaner 500ml,Home Care,Bottle,No Added Sugar,977.33,2025-07-28,Analyst_B,Validated
+PRD40234,Air Freshener Spray 300ml,Home Care,Jar,Gluten Free,309.8,2025-07-09,Analyst_A,Pending Review
+PRD40235,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,None Listed,748.75,2025-10-06,Analyst_A,Validated
+PRD40236,Energy Drink 250ml,Food & Beverage,Jar,Organic,1067.81,2025-03-09,Analyst_B,Flagged
+PRD40237,Hydrating Face Wash 100ml,Personal Care,Jar,Eco-Friendly Packaging,8452.83,2025-07-22,Analyst_B,Validated
+PRD40238,Oats Breakfast Cereal 500g,Food & Beverage,Pouch,None Listed,5628.53,2025-03-22,Analyst_A,Validated
+PRD40239,Body Lotion 200ml,Personal Care,Bottle,Vegan,392.99,2025-02-26,Analyst_D,Pending Review
+PRD40240,Herbal Soap 75g,Personal Care,Pouch,None Listed,940.72,2025-09-03,Analyst_B,Validated
+PRD40241,Instant Noodles 70g,Food & Beverage,Can,Organic,1186.51,2025-05-05,Analyst_D,Validated
+PRD40242,Greek Yogurt 400g,Food & Beverage,Bottle,Organic,106.84,2025-04-15,Analyst_C,Validated
+PRD40243,Herbal Soap 75g,Personal Care,Tube,100% Natural,646.54,2025-10-05,Analyst_D,Validated
+PRD40244,Air Freshener Spray 300ml,Home Care,Spray Bottle,None Listed,432.36,2025-01-30,Analyst_D,Flagged
+PRD40245,Energy Drink 250ml,Food & Beverage,Bottle,Cruelty Free,1118.87,2025-01-15,Analyst_B,Validated
+PRD40246,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,Eco-Friendly Packaging,826.84,2025-06-03,Analyst_D,Validated
+PRD40247,Whitening Toothpaste 80g,Personal Care,Box,Cruelty Free,6960.29,2025-06-24,Analyst_B,Validated
+PRD40248,Herbal Soap 75g,Personal Care,Jar,Eco-Friendly Packaging,162.6,2025-04-24,Analyst_B,Pending Review
+PRD40249,Instant Noodles 70g,Food & Beverage,Sachet,Paraben Free,312.97,2025-06-30,Analyst_A,Validated
+PRD40250,Fabric Softener 1L,Home Care,Pouch,Paraben Free,702.23,2025-04-24,Analyst_B,Pending Review
+PRD40251,Air Freshener Spray 300ml,Baby Care,Jar,100% Natural,579.1,2025-08-28,Analyst_A,Validated
+PRD40252,Green Tea Bags 25ct,Food & Beverage,Bottle,Eco-Friendly Packaging,149.44,2025-05-05,Analyst_C,Validated
+PRD40253,Greek Yogurt 400g,Food & Beverage,Pouch,None Listed,1065.93,2025-09-28,Analyst_A,Validated
+PRD40254,Hand Sanitizer Gel 100ml,Food & Beverage,Spray Bottle,None Listed,331.71,2025-07-29,Analyst_A,Pending Review
+PRD40255,Green Tea Bags 25ct,Food & Beverage,Bottle,None Listed,863.49,2025-06-10,Analyst_B,Validated
+PRD40256,Air Freshener Spray 300ml,Home Care,Pouch,Eco-Friendly Packaging,911.56,2025-08-11,Analyst_C,Validated
+PRD40257,Dishwashing Liquid 750ml,Home Care,Pouch,Sulfate Free,160.99,2025-08-10,Analyst_A,Validated
+PRD40258,Oats Breakfast Cereal 500g,Food & Beverage,Can,Vegan,712.97,2025-02-24,Analyst_C,Validated
+PRD40259,Energy Drink 250ml,Baby Care,Pouch,None Listed,742.6,2025-06-25,Analyst_A,Validated
+PRD40260,Hand Sanitizer Gel 100ml,Health & Wellness,Box,100% Natural,531.92,2025-09-20,Analyst_B,Validated
+PRD40261,Cold Pressed Coconut Oil 500ml,Health & Wellness,Box,Eco-Friendly Packaging,435.34,2025-07-14,Analyst_A,Validated
+PRD40262,Dishwashing Liquid 750ml,Personal Care,Spray Bottle,No Added Sugar,221.78,2025-09-20,Analyst_D,Validated
+PRD40263,Anti-Dandruff Shampoo 340ml,Personal Care,Jar,100% Natural,291.3,2025-01-27,Analyst_C,Validated
+PRD40264,Cold Pressed Coconut Oil 500ml,Food & Beverage,Jar,Gluten Free,105.52,2025-09-01,Analyst_A,Flagged
+PRD40265,Baby Wipes 80ct,Baby Care,Box,Paraben Free,728.29,2025-01-31,Analyst_C,Validated
+PRD40266,Baby Wipes 80ct,Baby Care,Pouch,Sulfate Free,694.79,2025-06-07,Analyst_A,Validated
+PRD40267,Green Tea Bags 25ct,Food & Beverage,Bottle,Vegan,665.96,2025-09-19,Analyst_A,Validated
+PRD40268,Baby Wipes 80ct,Baby Care,Sachet,No Added Sugar,1156.44,2025-03-04,Analyst_D,Validated
+PRD40269,Baby Wipes 80ct,Baby Care,Sachet,Sulfate Free,1072.63,2025-09-02,Analyst_B,Validated
+PRD40270,Anti-Dandruff Shampoo 340ml,Personal Care,Spray Bottle,Organic,629.77,2025-05-29,Analyst_A,Validated
+PRD40271,Multi-Surface Cleaner 500ml,Home Care,Can,None Listed,1054.57,2025-07-25,Analyst_B,Validated
+PRD40272,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Vegan,1094.67,2025-03-05,Analyst_C,Validated
+PRD40273,Herbal Soap 75g,Personal Care,Jar,None Listed,1169.87,2025-02-06,Analyst_D,Flagged
+PRD40274,Multi-Surface Cleaner 500ml,Home Care,Can,None Listed,1032.39,2025-03-18,Analyst_C,Validated
+PRD40275,Dishwashing Liquid 750ml,Personal Care,Spray Bottle,Eco-Friendly Packaging,669.82,2025-07-03,Analyst_D,Validated
+PRD40276,Body Lotion 200ml,Food & Beverage,Can,No Added Sugar,1158.69,2025-10-15,Analyst_D,Validated
+PRD40277,Sunscreen SPF50 50ml,Personal Care,Tube,Vegan,917.15,2025-07-03,Analyst_A,Validated
+PRD40278,Premium Basmati Rice 5kg,Food & Beverage,Jar,Organic,988.4,2025-01-12,Analyst_B,Validated
+PRD40279,Premium Basmati Rice 5kg,Food & Beverage,Spray Bottle,Dermatologically Tested,591.43,2025-09-13,Analyst_A,Validated
+PRD40280,Herbal Soap 75g,Personal Care,Pouch,Eco-Friendly Packaging,232.48,2025-03-06,Analyst_B,Validated
+PRD40281,Fabric Softener 1L,Home Care,Pouch,Vegan,1199.66,2025-07-07,Analyst_B,Flagged
+PRD40282,Greek Yogurt 400g,Food & Beverage,Tube,None Listed,323.98,2025-04-06,Analyst_C,Validated
+PRD40283,Greek Yogurt 400g,Food & Beverage,Tube,Eco-Friendly Packaging,708.32,2025-09-25,Analyst_A,Validated
+PRD40284,Cold Pressed Coconut Oil 500ml,Food & Beverage,Sachet,None Listed,87.17,2025-04-30,Analyst_A,Validated
+PRD40285,Premium Basmati Rice 5kg,Food & Beverage,Sachet,Cruelty Free,723.43,2025-01-19,Analyst_A,Flagged
+PRD40286,Instant Noodles 70g,Food & Beverage,Jar,Paraben Free,1187.77,2025-09-03,Analyst_C,Validated
+PRD40287,Sunscreen SPF50 50ml,Personal Care,Box,Dermatologically Tested,715.63,2025-07-12,Analyst_D,Validated
+PRD40288,Instant Noodles 70g,Food & Beverage,Box,Gluten Free,627.66,2025-08-31,Analyst_A,Validated
+PRD40289,Instant Noodles 70g,Food & Beverage,Can,Organic,1061.52,2025-08-21,Analyst_D,Validated
+PRD40290,Whitening Toothpaste 80g,Personal Care,Pouch,Dermatologically Tested,539.71,2025-07-23,Analyst_B,Validated
+PRD40291,Instant Noodles 70g,Food & Beverage,Tube,None Listed,108.2,2025-02-15,Analyst_D,Validated
+PRD40292,Multi-Surface Cleaner 500ml,Home Care,Sachet,Gluten Free,317.35,2025-02-27,Analyst_C,Validated
+PRD40293,Whitening Toothpaste 80g,Personal Care,Spray Bottle,Eco-Friendly Packaging,167.46,2025-02-23,Analyst_A,Flagged
+PRD40294,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,Paraben Free,825.55,2025-10-21,Analyst_C,Validated
+PRD40295,Air Freshener Spray 300ml,Home Care,Pouch,Cruelty Free,387.15,2025-08-22,Analyst_C,Validated
+PRD40296,Hand Sanitizer Gel 100ml,Health & Wellness,Bottle,None Listed,276.53,2025-05-24,Analyst_A,Flagged
+PRD40297,Green Tea Bags 25ct,Food & Beverage,Box,Eco-Friendly Packaging,571.99,2025-02-01,Analyst_C,Validated
+PRD40298,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Paraben Free,299.96,2025-02-23,Analyst_C,Flagged
+PRD40299,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Dermatologically Tested,740.34,2025-09-15,Analyst_D,Validated
+PRD40300,Multi-Surface Cleaner 500ml,Home Care,Jar,None Listed,1077.34,2025-05-12,Analyst_C,Validated
+PRD40301,Instant Noodles 70g,Food & Beverage,Spray Bottle,Eco-Friendly Packaging,1035.97,2025-04-05,Analyst_C,Validated
+PRD40302,Premium Basmati Rice 5kg,Food & Beverage,Tube,Dermatologically Tested,194.97,2025-07-07,Analyst_B,Validated
+PRD40303,Multi-Surface Cleaner 500ml,Home Care,Spray Bottle,Paraben Free,1055.51,2025-09-29,Analyst_B,Validated
+PRD40304,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,Cruelty Free,939.89,2025-04-09,Analyst_A,Flagged
+PRD40305,Dishwashing Liquid 750ml,Home Care,Box,Gluten Free,714.14,2025-04-20,Analyst_B,Validated
+PRD40306,Hydrating Face Wash 100ml,Personal Care,Can,Eco-Friendly Packaging,156.93,2025-09-12,Analyst_D,Validated
+PRD40307,Hand Sanitizer Gel 100ml,Health & Wellness,Box,Sulfate Free,160.29,2025-02-24,Analyst_B,Validated
+PRD40308,Fabric Softener 1L,Home Care,Sachet,Dermatologically Tested,819.9,2025-01-26,Analyst_C,Flagged
+PRD40309,Fabric Softener 1L,Home Care,Pouch,Organic,925.13,2025-04-23,Analyst_C,Validated
+PRD40310,Oats Breakfast Cereal 500g,Food & Beverage,Box,Sulfate Free,966.3,2025-02-03,Analyst_D,Validated
+PRD40311,Whitening Toothpaste 80g,Personal Care,Tube,Gluten Free,834.51,2025-01-26,Analyst_A,Validated
+PRD40312,Hydrating Face Wash 100ml,Personal Care,Jar,Organic,803.8,2025-01-06,Analyst_B,Validated
+PRD40313,Multi-Surface Cleaner 500ml,Home Care,Pouch,Vegan,247.95,2025-06-16,Analyst_B,Validated
+PRD40314,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,Organic,759.62,2025-10-26,Analyst_C,Validated
+PRD40315,Green Tea Bags 25ct,Food & Beverage,Can,Sulfate Free,797.44,2025-09-23,Analyst_D,Validated
+PRD40316,Green Tea Bags 25ct,Food & Beverage,Can,Cruelty Free,115.07,2025-10-16,Analyst_A,Validated
+PRD40317,Premium Basmati Rice 5kg,Food & Beverage,Can,None Listed,141.63,2025-01-03,Analyst_A,Validated
+PRD40318,Air Freshener Spray 300ml,Home Care,Jar,Paraben Free,141.85,2025-10-14,Analyst_B,Validated
+PRD40319,Energy Drink 250ml,Food & Beverage,Sachet,Sulfate Free,706.58,2025-10-23,Analyst_C,Validated
+PRD40320,Air Freshener Spray 300ml,Home Care,Pouch,Cruelty Free,524.51,2025-09-24,Analyst_A,Validated
+PRD40321,Premium Basmati Rice 5kg,Food & Beverage,Jar,No Added Sugar,1152.3,2025-01-31,Analyst_D,Validated
+PRD40322,Green Tea Bags 25ct,Food & Beverage,Can,Gluten Free,739.47,2025-02-27,Analyst_A,Validated
+PRD40323,Body Lotion 200ml,Personal Care,Box,Dermatologically Tested,217.79,2025-04-15,Analyst_D,Validated
+PRD40324,Oats Breakfast Cereal 500g,Food & Beverage,Box,Gluten Free,51.95,2025-04-07,Analyst_C,Validated
+PRD40325,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,None Listed,984.66,2025-04-02,Analyst_D,Validated
+PRD40326,Premium Basmati Rice 5kg,Food & Beverage,Bottle,Cruelty Free,234.93,2025-01-14,Analyst_C,Validated
+PRD40327,Green Tea Bags 25ct,Food & Beverage,Bottle,Eco-Friendly Packaging,254.54,2025-01-07,Analyst_A,Validated
+PRD40328,Air Freshener Spray 300ml,Home Care,Jar,Sulfate Free,1147.17,2025-08-27,Analyst_D,Validated
+PRD40329,Multi-Surface Cleaner 500ml,Home Care,Sachet,Eco-Friendly Packaging,1101.58,2025-08-05,Analyst_A,Validated
+PRD40330,Air Freshener Spray 300ml,Home Care,Tube,Organic,737.49,2025-08-23,Analyst_A,Pending Review
+PRD40331,Protein Bar 60g,Health & Wellness,Jar,Gluten Free,347.95,2025-05-02,Analyst_D,Validated
+PRD40332,Energy Drink 250ml,Food & Beverage,Jar,Paraben Free,1067.84,2025-03-26,Analyst_B,Validated
+PRD40333,Sunscreen SPF50 50ml,Personal Care,Can,100% Natural,760.49,2025-05-09,Analyst_D,Validated
+PRD40334,Oats Breakfast Cereal 500g,Food & Beverage,Bottle,Eco-Friendly Packaging,927.66,2025-02-18,Analyst_B,Flagged
+PRD40335,Multi-Surface Cleaner 500ml,Home Care,Bottle,Gluten Free,596.33,2025-07-09,Analyst_C,Validated
+PRD40336,Baby Wipes 80ct,Baby Care,Sachet,Cruelty Free,1000.33,2025-08-23,Analyst_A,Flagged
+PRD40337,Green Tea Bags 25ct,Food & Beverage,Bottle,Sulfate Free,937.55,2025-09-29,Analyst_D,Validated
+PRD40338,Sunscreen SPF50 50ml,Personal Care,Box,Organic,440.81,2025-03-15,Analyst_A,Validated
+PRD40339,Herbal Soap 75g,Personal Care,Can,No Added Sugar,331.86,2025-05-16,Analyst_A,Validated
+PRD40340,Green Tea Bags 25ct,Food & Beverage,Pouch,Vegan,129.34,2025-01-14,Analyst_A,Validated
+PRD40341,Hydrating Face Wash 100ml,Personal Care,Pouch,Cruelty Free,840.69,2025-03-17,Analyst_C,Pending Review
+PRD40342,Body Lotion 200ml,Personal Care,Sachet,Paraben Free,595.12,2025-07-06,Analyst_D,Validated
+PRD40343,Fabric Softener 1L,Home Care,Bottle,No Added Sugar,639.04,2025-04-03,Analyst_B,Validated
+PRD40344,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Paraben Free,192.85,2025-09-13,Analyst_A,Flagged
+PRD40345,Dishwashing Liquid 750ml,Home Care,Spray Bottle,Sulfate Free,9893.33,2025-07-20,Analyst_D,Validated
+PRD40346,Greek Yogurt 400g,Personal Care,Spray Bottle,Vegan,1037.89,2025-03-05,Analyst_C,Validated
+PRD40347,Cold Pressed Coconut Oil 500ml,Food & Beverage,Bottle,Dermatologically Tested,621.71,2025-08-18,Analyst_B,Validated
+PRD40348,Hand Sanitizer Gel 100ml,Health & Wellness,Box,None Listed,282.83,2025-01-08,Analyst_B,Pending Review
+PRD40349,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,Sulfate Free,1143.97,2025-07-11,Analyst_A,Validated
+PRD40350,Greek Yogurt 400g,Food & Beverage,Tube,100% Natural,116.71,2025-06-15,Analyst_A,Flagged
+PRD40351,Body Lotion 200ml,Personal Care,Tube,Eco-Friendly Packaging,169.08,2025-02-05,Analyst_D,Validated
+PRD40352,Energy Drink 250ml,Health & Wellness,Tube,Cruelty Free,53.46,2025-03-08,Analyst_A,Validated
+PRD40353,Body Lotion 200ml,Personal Care,Can,Vegan,705.01,2025-06-13,Analyst_A,Validated
+PRD40354,Sunscreen SPF50 50ml,Personal Care,Jar,None Listed,139.67,2025-03-28,Analyst_D,Validated
+PRD40355,Hydrating Face Wash 100ml,Personal Care,Pouch,Sulfate Free,1194.43,2025-06-03,Analyst_D,Validated
+PRD40356,Energy Drink 250ml,Food & Beverage,Jar,Paraben Free,963.69,2025-07-30,Analyst_C,Validated
+PRD40357,Multi-Surface Cleaner 500ml,Home Care,Tube,None Listed,770.75,2025-08-07,Analyst_B,Validated
+PRD40358,Hydrating Face Wash 100ml,Personal Care,Tube,Eco-Friendly Packaging,650.07,2025-09-10,Analyst_B,Validated
+PRD40359,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,Paraben Free,320.88,2025-01-19,Analyst_B,Validated
+PRD40360,Whitening Toothpaste 80g,Personal Care,Pouch,No Added Sugar,72.92,2025-01-15,Analyst_A,Validated
+PRD40361,Instant Noodles 70g,Food & Beverage,Sachet,Paraben Free,619.6,2025-08-08,Analyst_C,Validated
+PRD40362,Air Freshener Spray 300ml,Home Care,Bottle,Eco-Friendly Packaging,1019.61,2025-10-18,Analyst_B,Validated
+PRD40363,Sunscreen SPF50 50ml,Personal Care,Pouch,None Listed,789.86,2025-10-03,Analyst_A,Validated
+PRD40364,Energy Drink 250ml,Food & Beverage,Pouch,Paraben Free,140.73,2025-05-01,Analyst_D,Pending Review
+PRD40365,Energy Drink 250ml,Food & Beverage,Sachet,None Listed,624.14,2025-04-17,Analyst_D,Validated
+PRD40366,Fabric Softener 1L,Home Care,Pouch,Organic,141.81,2025-02-27,Analyst_B,Validated
+PRD40367,Energy Drink 250ml,Food & Beverage,Bottle,Cruelty Free,891.52,2025-08-14,Analyst_C,Validated
+PRD40368,Anti-Dandruff Shampoo 340ml,Personal Care,Box,None Listed,7911.62,2025-07-05,Analyst_A,Pending Review
+PRD40369,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Vegan,427.14,2025-03-18,Analyst_A,Validated
+PRD40370,Oats Breakfast Cereal 500g,Food & Beverage,Spray Bottle,Gluten Free,936.92,2025-10-17,Analyst_B,Validated
+PRD40371,Energy Drink 250ml,Food & Beverage,Box,100% Natural,1133.35,2025-03-29,Analyst_A,Validated
+PRD40372,Baby Wipes 80ct,Baby Care,Bottle,No Added Sugar,852.35,2025-02-11,Analyst_A,Pending Review
+PRD40373,Multi-Surface Cleaner 500ml,Home Care,Pouch,None Listed,7449.64,2025-02-05,Analyst_B,Validated
+PRD40374,Cold Pressed Coconut Oil 500ml,Baby Care,Box,Vegan,693.05,2025-03-30,Analyst_B,Validated
+PRD40375,Hand Sanitizer Gel 100ml,Health & Wellness,Sachet,Cruelty Free,602.25,2025-09-12,Analyst_D,Validated
+PRD40376,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Vegan,1042.99,2025-07-02,Analyst_A,Validated
+PRD40377,Air Freshener Spray 300ml,Home Care,Box,Eco-Friendly Packaging,993.03,2025-02-08,Analyst_B,Validated
+PRD40378,Greek Yogurt 400g,Food & Beverage,Can,Cruelty Free,899.95,2025-08-24,Analyst_A,Validated
+PRD40379,Greek Yogurt 400g,Food & Beverage,Pouch,Gluten Free,180.63,2025-06-12,Analyst_C,Validated
+PRD40380,Whitening Toothpaste 80g,Personal Care,Sachet,Paraben Free,40.96,2025-03-04,Analyst_B,Pending Review
+PRD40381,Air Freshener Spray 300ml,Home Care,Bottle,Eco-Friendly Packaging,116.92,2025-06-21,Analyst_D,Validated
+PRD40382,Fabric Softener 1L,Home Care,Can,100% Natural,6331.32,2025-05-27,Analyst_D,Validated
+PRD40383,Greek Yogurt 400g,Personal Care,Pouch,Vegan,1083.47,2025-04-23,Analyst_B,Flagged
+PRD40384,Fabric Softener 1L,Home Care,Pouch,Dermatologically Tested,6548.83,2025-06-23,Analyst_C,Validated
+PRD40385,Body Lotion 200ml,Personal Care,Box,Gluten Free,317.11,2025-09-20,Analyst_B,Validated
+PRD40386,Greek Yogurt 400g,Food & Beverage,Sachet,Cruelty Free,93.23,2025-09-20,Analyst_A,Flagged
+PRD40387,Body Lotion 200ml,Personal Care,Bottle,Cruelty Free,922.09,2025-06-22,Analyst_A,Flagged
+PRD40388,Protein Bar 60g,Health & Wellness,Spray Bottle,Eco-Friendly Packaging,693.0,2025-03-18,Analyst_B,Validated
+PRD40389,Fabric Softener 1L,Home Care,Jar,Dermatologically Tested,785.23,2025-07-08,Analyst_D,Validated
+PRD40390,Energy Drink 250ml,Health & Wellness,Pouch,Gluten Free,603.77,2025-01-18,Analyst_B,Validated
+PRD40391,Herbal Soap 75g,Personal Care,Bottle,100% Natural,1145.61,2025-05-06,Analyst_A,Pending Review
+PRD40392,Sunscreen SPF50 50ml,Personal Care,Pouch,Paraben Free,990.4,2025-08-15,Analyst_A,Validated
+PRD40393,Air Freshener Spray 300ml,Home Care,Pouch,Sulfate Free,1114.45,2025-09-23,Analyst_C,Validated
+PRD40394,Energy Drink 250ml,Food & Beverage,Pouch,None Listed,1117.18,2025-04-27,Analyst_D,Validated
+PRD40395,Protein Bar 60g,Health & Wellness,Tube,100% Natural,558.92,2025-07-22,Analyst_A,Flagged
+PRD40396,Hydrating Face Wash 100ml,Food & Beverage,Can,Vegan,510.28,2025-05-30,Analyst_A,Flagged
+PRD40397,Dishwashing Liquid 750ml,Home Care,Can,Sulfate Free,863.71,2025-07-07,Analyst_B,Validated
+PRD40398,Fabric Softener 1L,Home Care,Sachet,Organic,62.9,2025-04-03,Analyst_A,Validated
+PRD40399,Sunscreen SPF50 50ml,Personal Care,Spray Bottle,Cruelty Free,922.62,2025-08-31,Analyst_C,Validated
+PRD40400,Oats Breakfast Cereal 500g,Food & Beverage,Can,Gluten Free,521.47,2025-06-03,Analyst_B,Validated
+PRD40401,Fabric Softener 1L,Home Care,Sachet,Organic,847.91,2025-02-06,Analyst_C,Validated
+PRD40402,Green Tea Bags 25ct,Food & Beverage,Can,Vegan,7991.83,2025-09-15,Analyst_A,Flagged
+PRD40403,Energy Drink 250ml,Food & Beverage,Bottle,Gluten Free,744.33,2025-09-22,Analyst_B,Validated
+PRD40404,Air Freshener Spray 300ml,Home Care,Jar,Gluten Free,1067.51,2025-03-02,Analyst_D,Validated
+PRD40405,Hydrating Face Wash 100ml,Personal Care,Spray Bottle,Dermatologically Tested,798.57,2025-03-27,Analyst_A,Pending Review
+PRD40406,Whitening Toothpaste 80g,Personal Care,Can,None Listed,616.32,2025-01-17,Analyst_B,Validated
+PRD40407,Sunscreen SPF50 50ml,Personal Care,Tube,Dermatologically Tested,226.81,2025-06-09,Analyst_A,Validated
+PRD40408,Body Lotion 200ml,Personal Care,Jar,Cruelty Free,732.54,2025-07-17,Analyst_A,Validated
+PRD40409,Whitening Toothpaste 80g,Personal Care,Box,None Listed,674.62,2025-08-23,Analyst_B,Validated
+PRD40410,Protein Bar 60g,Health & Wellness,Jar,Gluten Free,306.91,2025-10-15,Analyst_C,Validated
+PRD40411,Hand Sanitizer Gel 100ml,Health & Wellness,Can,Cruelty Free,498.29,2025-08-25,Analyst_B,Validated
+PRD40412,Sunscreen SPF50 50ml,Personal Care,Spray Bottle,Vegan,574.58,2025-04-30,Analyst_C,Validated
+PRD40413,Green Tea Bags 25ct,Food & Beverage,Sachet,100% Natural,410.42,2025-04-19,Analyst_B,Validated
+PRD40414,Baby Wipes 80ct,Baby Care,Can,Cruelty Free,504.26,2025-04-03,Analyst_C,Validated
+PRD40415,Sunscreen SPF50 50ml,Personal Care,Box,Dermatologically Tested,85.92,2025-06-28,Analyst_D,Validated
+PRD40416,Hydrating Face Wash 100ml,Personal Care,Sachet,100% Natural,799.77,2025-04-26,Analyst_B,Flagged
+PRD40417,Energy Drink 250ml,Food & Beverage,Can,Vegan,92.29,2025-03-08,Analyst_B,Validated
+PRD40418,Instant Noodles 70g,Food & Beverage,Pouch,No Added Sugar,581.76,2025-01-02,Analyst_C,Validated
+PRD40419,Air Freshener Spray 300ml,Home Care,Bottle,Vegan,637.69,2025-01-19,Analyst_C,Validated
+PRD40420,Dishwashing Liquid 750ml,Home Care,Tube,Dermatologically Tested,132.8,2025-02-06,Analyst_A,Validated
+PRD40421,Greek Yogurt 400g,Food & Beverage,Spray Bottle,Sulfate Free,1118.82,2025-05-18,Analyst_B,Validated
+PRD40422,Hydrating Face Wash 100ml,Personal Care,Can,Sulfate Free,988.32,2025-03-04,Analyst_A,Validated
+PRD40423,Multi-Surface Cleaner 500ml,Home Care,Can,Dermatologically Tested,645.13,2025-10-26,Analyst_D,Pending Review
+PRD40424,Baby Wipes 80ct,Baby Care,Sachet,Organic,147.16,2025-06-30,Analyst_C,Validated
+PRD40425,Instant Noodles 70g,Food & Beverage,Pouch,Organic,662.98,2025-09-03,Analyst_B,Validated
+PRD40426,Air Freshener Spray 300ml,Home Care,Pouch,Cruelty Free,787.7,2025-05-02,Analyst_B,Validated
+PRD40427,Cold Pressed Coconut Oil 500ml,Food & Beverage,Spray Bottle,Vegan,373.92,2025-02-20,Analyst_D,Validated
+PRD40428,Multi-Surface Cleaner 500ml,Home Care,Can,None Listed,593.36,2025-08-23,Analyst_B,Flagged
+PRD40429,Body Lotion 200ml,Personal Care,Tube,100% Natural,907.54,2025-09-25,Analyst_C,Validated
+PRD40430,Air Freshener Spray 300ml,Home Care,Bottle,Dermatologically Tested,1164.84,2025-03-24,Analyst_A,Validated
+PRD40431,Hand Sanitizer Gel 100ml,Health & Wellness,Sachet,No Added Sugar,213.37,2025-05-29,Analyst_C,Validated
+PRD40432,Dishwashing Liquid 750ml,Home Care,Tube,Eco-Friendly Packaging,773.53,2025-06-01,Analyst_C,Validated
+PRD40433,Premium Basmati Rice 5kg,Home Care,Pouch,Dermatologically Tested,1105.91,2025-06-08,Analyst_B,Validated
+PRD40434,Whitening Toothpaste 80g,Personal Care,Bottle,Dermatologically Tested,72.27,2025-05-13,Analyst_B,Validated
+PRD40435,Protein Bar 60g,Health & Wellness,Tube,Eco-Friendly Packaging,1169.5,2025-02-27,Analyst_A,Validated
+PRD40436,Instant Noodles 70g,Food & Beverage,Jar,None Listed,908.11,2025-03-18,Analyst_D,Validated
+PRD40437,Whitening Toothpaste 80g,Personal Care,Bottle,None Listed,560.87,2025-09-24,Analyst_A,Validated
+PRD40438,Cold Pressed Coconut Oil 500ml,Food & Beverage,Can,No Added Sugar,153.37,2025-09-25,Analyst_A,Pending Review
+PRD40439,Protein Bar 60g,Health & Wellness,Spray Bottle,Dermatologically Tested,483.73,2025-01-27,Analyst_C,Validated
+PRD40440,Hydrating Face Wash 100ml,Personal Care,Pouch,Organic,571.02,2025-10-10,Analyst_A,Validated
+PRD40441,Green Tea Bags 25ct,Food & Beverage,Bottle,100% Natural,236.46,2025-09-16,Analyst_C,Validated
+PRD40442,Body Lotion 200ml,Personal Care,Can,Sulfate Free,1006.53,2025-07-26,Analyst_D,Validated
+PRD40443,Green Tea Bags 25ct,Baby Care,Tube,No Added Sugar,1045.85,2025-04-30,Analyst_D,Validated
+PRD40444,Body Lotion 200ml,Personal Care,Sachet,None Listed,83.13,2025-04-28,Analyst_B,Validated
+PRD40445,Herbal Soap 75g,Personal Care,Can,None Listed,696.75,2025-04-14,Analyst_A,Pending Review
+PRD40446,Hydrating Face Wash 100ml,Personal Care,Spray Bottle,None Listed,741.72,2025-07-03,Analyst_A,Validated
+PRD40447,Hydrating Face Wash 100ml,Personal Care,Pouch,100% Natural,756.0,2025-06-19,Analyst_A,Validated
+PRD40448,Oats Breakfast Cereal 500g,Food & Beverage,Pouch,None Listed,291.63,2025-06-15,Analyst_A,Validated
+PRD40449,Hand Sanitizer Gel 100ml,Health & Wellness,Can,Eco-Friendly Packaging,391.38,2025-03-02,Analyst_B,Validated
+PRD40450,Energy Drink 250ml,Food & Beverage,Bottle,Organic,141.46,2025-09-18,Analyst_A,Flagged
+PRD40451,Hand Sanitizer Gel 100ml,Personal Care,Bottle,Cruelty Free,331.66,2025-10-08,Analyst_B,Flagged
+PRD40452,Greek Yogurt 400g,Food & Beverage,Pouch,Gluten Free,148.48,2025-03-17,Analyst_D,Validated
+PRD40453,Herbal Soap 75g,Personal Care,Spray Bottle,Sulfate Free,718.39,2025-02-14,Analyst_B,Validated
+PRD40454,Protein Bar 60g,Health & Wellness,Jar,No Added Sugar,1096.36,2025-05-27,Analyst_A,Validated
+PRD40455,Body Lotion 200ml,Baby Care,Can,Sulfate Free,931.5,2025-05-27,Analyst_A,Validated
+PRD40456,Premium Basmati Rice 5kg,Food & Beverage,Box,None Listed,191.52,2025-05-21,Analyst_D,Validated
+PRD40457,Cold Pressed Coconut Oil 500ml,Food & Beverage,Bottle,Paraben Free,405.82,2025-04-24,Analyst_B,Validated
+PRD40458,Instant Noodles 70g,Food & Beverage,Jar,None Listed,658.6,2025-01-24,Analyst_B,Flagged
+PRD40459,Green Tea Bags 25ct,Food & Beverage,Jar,Sulfate Free,887.8,2025-05-31,Analyst_A,Flagged
+PRD40460,Whitening Toothpaste 80g,Personal Care,Bottle,None Listed,195.97,2025-01-03,Analyst_C,Pending Review
+PRD40461,Protein Bar 60g,Health & Wellness,Can,Sulfate Free,343.97,2025-02-26,Analyst_B,Flagged
+PRD40462,Anti-Dandruff Shampoo 340ml,Personal Care,Can,100% Natural,1069.22,2025-03-08,Analyst_C,Validated
+PRD40463,Energy Drink 250ml,Food & Beverage,Spray Bottle,None Listed,211.63,2025-07-04,Analyst_A,Flagged
+PRD40464,Fabric Softener 1L,Home Care,Spray Bottle,Paraben Free,1004.07,2025-01-29,Analyst_B,Validated
+PRD40465,Instant Noodles 70g,Food & Beverage,Bottle,Vegan,887.84,2025-01-19,Analyst_B,Validated
+PRD40466,Instant Noodles 70g,Food & Beverage,Sachet,Eco-Friendly Packaging,40.42,2025-06-23,Analyst_A,Pending Review
+PRD40467,Instant Noodles 70g,Food & Beverage,Tube,Cruelty Free,42.28,2025-01-27,Analyst_A,Validated
+PRD40468,Sunscreen SPF50 50ml,Personal Care,Jar,None Listed,249.83,2025-01-18,Analyst_B,Validated
+PRD40469,Energy Drink 250ml,Food & Beverage,Jar,Cruelty Free,967.26,2025-10-23,Analyst_A,Validated
+PRD40470,Sunscreen SPF50 50ml,Personal Care,Jar,100% Natural,971.63,2025-04-25,Analyst_A,Pending Review
+PRD40471,Instant Noodles 70g,Food & Beverage,Can,Paraben Free,199.72,2025-03-13,Analyst_A,Validated
+PRD40472,Greek Yogurt 400g,Food & Beverage,Tube,No Added Sugar,6322.6,2025-03-15,Analyst_C,Validated
+PRD40473,Premium Basmati Rice 5kg,Food & Beverage,Sachet,100% Natural,614.76,2025-01-08,Analyst_A,Validated
+PRD40474,Hand Sanitizer Gel 100ml,Health & Wellness,Pouch,None Listed,8296.13,2025-08-15,Analyst_D,Validated
+PRD40475,Hand Sanitizer Gel 100ml,Health & Wellness,Spray Bottle,Eco-Friendly Packaging,361.03,2025-02-16,Analyst_B,Validated
+PRD40476,Oats Breakfast Cereal 500g,Food & Beverage,Can,None Listed,918.44,2025-05-20,Analyst_C,Validated
+PRD40477,Fabric Softener 1L,Home Care,Tube,Dermatologically Tested,1154.83,2025-02-11,Analyst_D,Validated
+PRD40478,Dishwashing Liquid 750ml,Home Care,Tube,Dermatologically Tested,396.69,2025-09-18,Analyst_C,Flagged
+PRD40479,Green Tea Bags 25ct,Food & Beverage,Tube,Vegan,64.51,2025-08-04,Analyst_B,Validated
+PRD40480,Hand Sanitizer Gel 100ml,Home Care,Tube,None Listed,1132.49,2025-07-01,Analyst_B,Pending Review
+PRD40481,Body Lotion 200ml,Personal Care,Box,Dermatologically Tested,142.97,2025-01-03,Analyst_B,Validated
+PRD40482,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Sulfate Free,304.28,2025-02-08,Analyst_A,Validated
+PRD40483,Baby Wipes 80ct,Baby Care,Can,Eco-Friendly Packaging,230.71,2025-08-21,Analyst_A,Validated
+PRD40484,Multi-Surface Cleaner 500ml,Home Care,Jar,Organic,8830.68,2025-08-26,Analyst_C,Validated
+PRD40485,Herbal Soap 75g,Personal Care,Box,Eco-Friendly Packaging,505.62,2025-06-25,Analyst_A,Validated
+PRD40486,Premium Basmati Rice 5kg,Food & Beverage,Sachet,Gluten Free,60.25,2025-03-06,Analyst_B,Pending Review
+PRD40487,Anti-Dandruff Shampoo 340ml,Personal Care,Jar,Organic,1109.38,2025-05-13,Analyst_C,Validated
+PRD40488,Fabric Softener 1L,Home Care,Jar,No Added Sugar,1155.19,2025-02-15,Analyst_C,Validated
+PRD40489,Whitening Toothpaste 80g,Personal Care,Jar,Cruelty Free,84.44,2025-06-22,Analyst_D,Validated
+PRD40490,Body Lotion 200ml,Personal Care,Jar,Eco-Friendly Packaging,680.36,2025-06-01,Analyst_D,Validated
+PRD40491,Energy Drink 250ml,Food & Beverage,Can,Organic,51.12,2025-02-19,Analyst_B,Pending Review
+PRD40492,Air Freshener Spray 300ml,Home Care,Pouch,Dermatologically Tested,358.53,2025-09-22,Analyst_B,Validated
+PRD40493,Body Lotion 200ml,Personal Care,Can,No Added Sugar,970.05,2025-02-26,Analyst_C,Validated
+PRD40494,Instant Noodles 70g,Food & Beverage,Pouch,None Listed,9173.62,2025-10-16,Analyst_A,Validated
+PRD40495,Premium Basmati Rice 5kg,Food & Beverage,Bottle,Gluten Free,150.74,2025-01-15,Analyst_A,Validated
+PRD40496,Hydrating Face Wash 100ml,Personal Care,Box,Paraben Free,536.7,2025-05-07,Analyst_B,Validated
+PRD40497,Body Lotion 200ml,Personal Care,Sachet,Sulfate Free,461.86,2025-01-14,Analyst_A,Validated
+PRD40498,Sunscreen SPF50 50ml,Personal Care,Sachet,Gluten Free,567.87,2025-04-13,Analyst_D,Validated
+PRD40499,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,None Listed,648.24,2025-01-25,Analyst_A,Validated
+PRD40500,Protein Bar 60g,Health & Wellness,Tube,Vegan,373.21,2025-06-27,Analyst_D,Pending Review
+PRD40501,Fabric Softener 1L,Home Care,Jar,Paraben Free,347.81,2025-07-05,Analyst_B,Pending Review
+PRD40502,Green Tea Bags 25ct,Home Care,Sachet,None Listed,646.57,2025-03-14,Analyst_B,Validated
+PRD40503,Whitening Toothpaste 80g,Personal Care,Jar,100% Natural,988.89,2025-02-02,Analyst_B,Validated
+PRD40504,Instant Noodles 70g,Food & Beverage,Jar,Organic,245.72,2025-02-17,Analyst_D,Validated
+PRD40505,Fabric Softener 1L,Home Care,Tube,None Listed,404.48,2025-08-02,Analyst_D,Validated
+PRD40506,Protein Bar 60g,Health & Wellness,Pouch,None Listed,232.52,2025-09-08,Analyst_B,Pending Review
+PRD40507,Baby Wipes 80ct,Baby Care,Jar,Organic,789.5,2025-08-30,Analyst_B,Flagged
+PRD40508,Cold Pressed Coconut Oil 500ml,Food & Beverage,Jar,100% Natural,426.16,2025-01-08,Analyst_C,Validated
+PRD40509,Instant Noodles 70g,Food & Beverage,Spray Bottle,Sulfate Free,118.93,2025-07-12,Analyst_A,Validated
+PRD40510,Whitening Toothpaste 80g,Personal Care,Box,Sulfate Free,304.46,2025-03-17,Analyst_A,Flagged
+PRD40511,Sunscreen SPF50 50ml,Personal Care,Jar,100% Natural,909.71,2025-04-15,Analyst_C,Validated
+PRD40512,Premium Basmati Rice 5kg,Food & Beverage,Can,No Added Sugar,630.12,2025-03-15,Analyst_A,Pending Review
+PRD40513,Whitening Toothpaste 80g,Health & Wellness,Sachet,Gluten Free,640.53,2025-01-03,Analyst_D,Validated
+PRD40514,Protein Bar 60g,Health & Wellness,Pouch,Dermatologically Tested,462.1,2025-03-28,Analyst_C,Validated
+PRD40515,Herbal Soap 75g,Personal Care,Pouch,100% Natural,486.33,2025-03-03,Analyst_B,Validated
+PRD40516,Oats Breakfast Cereal 500g,Food & Beverage,Spray Bottle,Organic,917.48,2025-01-16,Analyst_B,Validated
+PRD40517,Whitening Toothpaste 80g,Personal Care,Tube,Dermatologically Tested,94.23,2025-06-17,Analyst_B,Validated
+PRD40518,Herbal Soap 75g,Personal Care,Spray Bottle,None Listed,402.63,2025-09-26,Analyst_B,Validated
+PRD40519,Herbal Soap 75g,Personal Care,Tube,Organic,614.03,2025-04-06,Analyst_C,Validated
+PRD40520,Herbal Soap 75g,Personal Care,Bottle,No Added Sugar,303.84,2025-01-24,Analyst_B,Validated
+PRD40521,Fabric Softener 1L,Home Care,Pouch,100% Natural,76.12,2025-08-31,Analyst_D,Validated
+PRD40522,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Vegan,872.1,2025-02-25,Analyst_B,Pending Review
+PRD40523,Body Lotion 200ml,Personal Care,Box,Eco-Friendly Packaging,132.43,2025-10-12,Analyst_B,Pending Review
+PRD40524,Premium Basmati Rice 5kg,Food & Beverage,Can,Cruelty Free,1145.19,2025-10-06,Analyst_D,Validated
+PRD40525,Protein Bar 60g,Health & Wellness,Can,100% Natural,9326.79,2025-05-31,Analyst_B,Flagged
+PRD40526,Air Freshener Spray 300ml,Home Care,Spray Bottle,Sulfate Free,633.56,2025-02-07,Analyst_B,Validated
+PRD40527,Air Freshener Spray 300ml,Home Care,Sachet,Sulfate Free,1146.01,2025-04-03,Analyst_A,Validated
+PRD40528,Energy Drink 250ml,Food & Beverage,Sachet,None Listed,252.23,2025-07-03,Analyst_B,Validated
+PRD40529,Premium Basmati Rice 5kg,Food & Beverage,Box,100% Natural,339.42,2025-06-07,Analyst_A,Validated
+PRD40530,Sunscreen SPF50 50ml,Personal Care,Jar,No Added Sugar,440.04,2025-07-15,Analyst_C,Validated
+PRD40531,Sunscreen SPF50 50ml,Personal Care,Can,None Listed,830.59,2025-07-29,Analyst_B,Validated
+PRD40532,Air Freshener Spray 300ml,Home Care,Can,Dermatologically Tested,118.7,2025-01-16,Analyst_D,Pending Review
+PRD40533,Energy Drink 250ml,Food & Beverage,Box,Eco-Friendly Packaging,561.88,2025-07-23,Analyst_B,Validated
+PRD40534,Energy Drink 250ml,Food & Beverage,Spray Bottle,Organic,414.52,2025-06-08,Analyst_A,Validated
+PRD40535,Protein Bar 60g,Health & Wellness,Sachet,Eco-Friendly Packaging,313.33,2025-05-14,Analyst_A,Validated
+PRD40536,Cold Pressed Coconut Oil 500ml,Food & Beverage,Bottle,Dermatologically Tested,612.65,2025-10-04,Analyst_B,Validated
+PRD40537,Green Tea Bags 25ct,Food & Beverage,Jar,Gluten Free,479.94,2025-07-21,Analyst_B,Validated
+PRD40538,Green Tea Bags 25ct,Food & Beverage,Tube,None Listed,319.24,2025-03-12,Analyst_D,Validated
+PRD40539,Sunscreen SPF50 50ml,Personal Care,Can,100% Natural,148.79,2025-02-01,Analyst_A,Validated
+PRD40540,Cold Pressed Coconut Oil 500ml,Food & Beverage,Jar,Gluten Free,124.78,2025-03-05,Analyst_B,Validated
+PRD40541,Protein Bar 60g,Health & Wellness,Bottle,None Listed,410.11,2025-04-17,Analyst_A,Validated
+PRD40542,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Organic,1187.95,2025-08-22,Analyst_B,Pending Review
+PRD40543,Energy Drink 250ml,Food & Beverage,Spray Bottle,None Listed,425.73,2025-04-22,Analyst_B,Validated
+PRD40544,Instant Noodles 70g,Food & Beverage,Can,Organic,59.14,2025-02-15,Analyst_C,Validated
+PRD40545,Dishwashing Liquid 750ml,Home Care,Jar,Eco-Friendly Packaging,208.13,2025-04-13,Analyst_D,Validated
+PRD40546,Greek Yogurt 400g,Food & Beverage,Jar,Paraben Free,983.22,2025-07-03,Analyst_A,Flagged
+PRD40547,Dishwashing Liquid 750ml,Home Care,Can,None Listed,582.71,2025-01-11,Analyst_C,Validated
+PRD40548,Green Tea Bags 25ct,Food & Beverage,Jar,Gluten Free,943.9,2025-10-24,Analyst_D,Validated
+PRD40549,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,Paraben Free,532.84,2025-08-19,Analyst_C,Validated
+PRD40550,Instant Noodles 70g,Food & Beverage,Can,100% Natural,855.44,2025-02-28,Analyst_B,Validated
+PRD40551,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,None Listed,1062.08,2025-07-27,Analyst_D,Validated
+PRD40552,Hand Sanitizer Gel 100ml,Health & Wellness,Bottle,100% Natural,390.44,2025-10-04,Analyst_B,Validated
+PRD40553,Dishwashing Liquid 750ml,Home Care,Spray Bottle,Gluten Free,674.95,2025-08-20,Analyst_A,Validated
+PRD40554,Anti-Dandruff Shampoo 340ml,Personal Care,Spray Bottle,Paraben Free,723.04,2025-04-05,Analyst_A,Pending Review
+PRD40555,Herbal Soap 75g,Baby Care,Spray Bottle,None Listed,1198.3,2025-08-25,Analyst_C,Validated
+PRD40556,Oats Breakfast Cereal 500g,Food & Beverage,Box,Paraben Free,709.04,2025-01-29,Analyst_B,Flagged
+PRD40557,Protein Bar 60g,Health & Wellness,Bottle,Dermatologically Tested,276.12,2025-09-05,Analyst_B,Validated
+PRD40558,Herbal Soap 75g,Personal Care,Spray Bottle,Cruelty Free,1127.97,2025-08-19,Analyst_C,Validated
+PRD40559,Herbal Soap 75g,Personal Care,Box,No Added Sugar,1019.24,2025-09-11,Analyst_B,Validated
+PRD40560,Multi-Surface Cleaner 500ml,Home Care,Spray Bottle,No Added Sugar,629.19,2025-10-18,Analyst_C,Validated
+PRD40561,Energy Drink 250ml,Food & Beverage,Sachet,Eco-Friendly Packaging,829.16,2025-01-17,Analyst_C,Validated
+PRD40562,Baby Wipes 80ct,Baby Care,Jar,None Listed,1157.9,2025-02-20,Analyst_C,Validated
+PRD40563,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Dermatologically Tested,178.85,2025-08-17,Analyst_D,Validated
+PRD40564,Anti-Dandruff Shampoo 340ml,Personal Care,Box,None Listed,1159.5,2025-06-15,Analyst_B,Validated
+PRD40565,Green Tea Bags 25ct,Food & Beverage,Jar,Sulfate Free,555.96,2025-01-14,Analyst_A,Flagged
+PRD40566,Anti-Dandruff Shampoo 340ml,Personal Care,Box,100% Natural,186.23,2025-02-12,Analyst_B,Validated
+PRD40567,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Dermatologically Tested,201.58,2025-04-09,Analyst_C,Validated
+PRD40568,Multi-Surface Cleaner 500ml,Home Care,Can,Sulfate Free,930.39,2025-01-11,Analyst_A,Validated
+PRD40569,Anti-Dandruff Shampoo 340ml,Personal Care,Spray Bottle,Dermatologically Tested,1066.24,2025-08-29,Analyst_A,Validated
+PRD40570,Sunscreen SPF50 50ml,Personal Care,Bottle,100% Natural,119.23,2025-10-27,Analyst_C,Validated
+PRD40571,Herbal Soap 75g,Personal Care,Can,Paraben Free,787.68,2025-07-12,Analyst_D,Flagged
+PRD40572,Air Freshener Spray 300ml,Home Care,Tube,Paraben Free,61.06,2025-03-13,Analyst_B,Validated
+PRD40573,Protein Bar 60g,Health & Wellness,Jar,Eco-Friendly Packaging,697.41,2025-06-19,Analyst_D,Validated
+PRD40574,Energy Drink 250ml,Food & Beverage,Sachet,Organic,612.11,2025-01-22,Analyst_D,Flagged
+PRD40575,Energy Drink 250ml,Food & Beverage,Pouch,Eco-Friendly Packaging,593.6,2025-08-21,Analyst_C,Validated
+PRD40576,Premium Basmati Rice 5kg,Food & Beverage,Sachet,Gluten Free,440.4,2025-01-02,Analyst_B,Validated
+PRD40577,Green Tea Bags 25ct,Food & Beverage,Tube,Gluten Free,662.09,2025-08-26,Analyst_A,Pending Review
+PRD40578,Hydrating Face Wash 100ml,Personal Care,Jar,Paraben Free,834.68,2025-03-12,Analyst_B,Validated
+PRD40579,Instant Noodles 70g,Food & Beverage,Sachet,Sulfate Free,1135.48,2025-05-09,Analyst_D,Validated
+PRD40580,Protein Bar 60g,Health & Wellness,Can,Cruelty Free,145.85,2025-04-16,Analyst_C,Validated
+PRD40581,Whitening Toothpaste 80g,Personal Care,Pouch,Paraben Free,78.36,2025-03-17,Analyst_A,Validated
+PRD40582,Body Lotion 200ml,Personal Care,Pouch,Sulfate Free,227.83,2025-10-22,Analyst_D,Validated
+PRD40583,Sunscreen SPF50 50ml,Personal Care,Pouch,None Listed,277.36,2025-09-12,Analyst_B,Validated
+PRD40584,Whitening Toothpaste 80g,Personal Care,Sachet,Vegan,70.89,2025-01-07,Analyst_A,Validated
+PRD40585,Protein Bar 60g,Health & Wellness,Bottle,Vegan,830.23,2025-07-23,Analyst_B,Validated
+PRD40586,Body Lotion 200ml,Personal Care,Spray Bottle,Sulfate Free,140.27,2025-02-20,Analyst_D,Flagged
+PRD40587,Oats Breakfast Cereal 500g,Food & Beverage,Can,None Listed,389.28,2025-04-02,Analyst_B,Flagged
+PRD40588,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Sulfate Free,477.09,2025-05-31,Analyst_C,Validated
+PRD40589,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,Paraben Free,767.84,2025-05-12,Analyst_D,Validated
+PRD40590,Greek Yogurt 400g,Food & Beverage,Jar,Gluten Free,373.6,2025-10-01,Analyst_D,Validated
+PRD40591,Fabric Softener 1L,Home Care,Bottle,Paraben Free,936.97,2025-01-06,Analyst_C,Validated
+PRD40592,Hydrating Face Wash 100ml,Personal Care,Bottle,Gluten Free,408.73,2025-03-14,Analyst_A,Flagged
+PRD40593,Hand Sanitizer Gel 100ml,Health & Wellness,Sachet,Dermatologically Tested,943.12,2025-01-18,Analyst_B,Validated
+PRD40594,Body Lotion 200ml,Food & Beverage,Sachet,None Listed,323.66,2025-09-18,Analyst_C,Validated
+PRD40595,Multi-Surface Cleaner 500ml,Home Care,Pouch,Cruelty Free,190.54,2025-05-17,Analyst_D,Validated
+PRD40596,Energy Drink 250ml,Baby Care,Spray Bottle,Organic,54.36,2025-06-19,Analyst_C,Validated
+PRD40597,Green Tea Bags 25ct,Food & Beverage,Pouch,Paraben Free,230.96,2025-10-24,Analyst_B,Validated
+PRD40598,Instant Noodles 70g,Food & Beverage,Pouch,No Added Sugar,642.58,2025-04-15,Analyst_B,Validated
+PRD40599,Cold Pressed Coconut Oil 500ml,Food & Beverage,Pouch,100% Natural,1052.25,2025-03-14,Analyst_D,Validated
+PRD40600,Baby Wipes 80ct,Baby Care,Box,Organic,1174.34,2025-02-28,Analyst_B,Pending Review
+PRD40601,Herbal Soap 75g,Personal Care,Jar,Vegan,234.02,2025-06-26,Analyst_C,Validated
+PRD40602,Sunscreen SPF50 50ml,Personal Care,Pouch,100% Natural,859.33,2025-10-15,Analyst_B,Validated
+PRD40603,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,None Listed,108.53,2025-06-21,Analyst_B,Validated
+PRD40604,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Cruelty Free,656.58,2025-06-19,Analyst_B,Validated
+PRD40605,Sunscreen SPF50 50ml,Personal Care,Jar,100% Natural,782.33,2025-07-03,Analyst_D,Validated
+PRD40606,Baby Wipes 80ct,Baby Care,Box,Organic,274.75,2025-04-06,Analyst_A,Validated
+PRD40607,Herbal Soap 75g,Personal Care,Box,Cruelty Free,857.38,2025-09-28,Analyst_A,Validated
+PRD40608,Greek Yogurt 400g,Food & Beverage,Jar,Sulfate Free,102.86,2025-09-21,Analyst_A,Validated
+PRD40609,Whitening Toothpaste 80g,Personal Care,Bottle,100% Natural,1004.64,2025-02-06,Analyst_B,Validated
+PRD40610,Instant Noodles 70g,Health & Wellness,Tube,None Listed,929.42,2025-03-27,Analyst_C,Flagged
+PRD40611,Instant Noodles 70g,Food & Beverage,Tube,Eco-Friendly Packaging,76.45,2025-06-17,Analyst_C,Validated
+PRD40612,Instant Noodles 70g,Food & Beverage,Tube,None Listed,673.27,2025-10-23,Analyst_B,Validated
+PRD40613,Instant Noodles 70g,Food & Beverage,Can,No Added Sugar,55.22,2025-05-17,Analyst_B,Validated
+PRD40614,Greek Yogurt 400g,Food & Beverage,Can,100% Natural,804.16,2025-06-26,Analyst_D,Flagged
+PRD40615,Oats Breakfast Cereal 500g,Food & Beverage,Spray Bottle,Paraben Free,452.55,2025-02-06,Analyst_A,Validated
+PRD40616,Sunscreen SPF50 50ml,Personal Care,Spray Bottle,None Listed,118.08,2025-07-31,Analyst_A,Validated
+PRD40617,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Gluten Free,407.31,2025-04-09,Analyst_B,Validated
+PRD40618,Oats Breakfast Cereal 500g,Food & Beverage,Tube,Gluten Free,1174.0,2025-05-04,Analyst_A,Validated
+PRD40619,Protein Bar 60g,Health & Wellness,Box,None Listed,553.21,2025-01-28,Analyst_B,Validated
+PRD40620,Herbal Soap 75g,Personal Care,Can,Gluten Free,830.06,2025-04-26,Analyst_D,Validated
+PRD40621,Baby Wipes 80ct,Baby Care,Can,Gluten Free,7961.29,2025-02-06,Analyst_D,Validated
+PRD40622,Hydrating Face Wash 100ml,Personal Care,Box,Sulfate Free,848.83,2025-09-04,Analyst_B,Pending Review
+PRD40623,Body Lotion 200ml,Personal Care,Can,No Added Sugar,338.66,2025-01-15,Analyst_A,Validated
+PRD40624,Air Freshener Spray 300ml,Home Care,Tube,Organic,638.6,2025-05-14,Analyst_B,Validated
+PRD40625,Greek Yogurt 400g,Food & Beverage,Box,None Listed,772.98,2025-04-13,Analyst_A,Validated
+PRD40626,Fabric Softener 1L,Home Care,Pouch,None Listed,393.56,2025-02-27,Analyst_A,Validated
+PRD40627,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,None Listed,702.09,2025-05-29,Analyst_A,Pending Review
+PRD40628,Green Tea Bags 25ct,Food & Beverage,Bottle,Gluten Free,781.35,2025-06-11,Analyst_A,Validated
+PRD40629,Energy Drink 250ml,Food & Beverage,Bottle,Paraben Free,737.6,2025-07-03,Analyst_B,Validated
+PRD40630,Sunscreen SPF50 50ml,Personal Care,Jar,Organic,567.91,2025-04-26,Analyst_D,Validated
+PRD40631,Sunscreen SPF50 50ml,Personal Care,Box,100% Natural,560.12,2025-08-01,Analyst_D,Flagged
+PRD40632,Greek Yogurt 400g,Food & Beverage,Jar,No Added Sugar,391.22,2025-06-22,Analyst_C,Validated
+PRD40633,Fabric Softener 1L,Home Care,Tube,None Listed,364.18,2025-03-22,Analyst_A,Validated
+PRD40634,Protein Bar 60g,Health & Wellness,Bottle,Cruelty Free,668.75,2025-03-09,Analyst_B,Validated
+PRD40635,Green Tea Bags 25ct,Food & Beverage,Sachet,None Listed,49.27,2025-07-18,Analyst_C,Validated
+PRD40636,Anti-Dandruff Shampoo 340ml,Personal Care,Jar,100% Natural,442.69,2025-04-30,Analyst_C,Validated
+PRD40637,Whitening Toothpaste 80g,Personal Care,Spray Bottle,Vegan,462.17,2025-03-30,Analyst_D,Validated
+PRD40638,Whitening Toothpaste 80g,Personal Care,Jar,Paraben Free,1132.27,2025-09-08,Analyst_D,Pending Review
+PRD40639,Oats Breakfast Cereal 500g,Food & Beverage,Bottle,Eco-Friendly Packaging,962.94,2025-01-30,Analyst_A,Validated
+PRD40640,Fabric Softener 1L,Home Care,Sachet,100% Natural,371.61,2025-04-28,Analyst_D,Validated
+PRD40641,Hydrating Face Wash 100ml,Home Care,Sachet,Organic,808.51,2025-07-05,Analyst_C,Validated
+PRD40642,Greek Yogurt 400g,Food & Beverage,Spray Bottle,Gluten Free,543.73,2025-06-06,Analyst_D,Pending Review
+PRD40643,Cold Pressed Coconut Oil 500ml,Food & Beverage,Jar,Organic,1074.15,2025-04-03,Analyst_C,Pending Review
+PRD40644,Air Freshener Spray 300ml,Home Care,Box,No Added Sugar,272.43,2025-10-19,Analyst_B,Validated
+PRD40645,Instant Noodles 70g,Food & Beverage,Can,No Added Sugar,588.24,2025-09-07,Analyst_C,Validated
+PRD40646,Hydrating Face Wash 100ml,Personal Care,Sachet,Gluten Free,50.06,2025-01-28,Analyst_A,Validated
+PRD40647,Sunscreen SPF50 50ml,Personal Care,Sachet,None Listed,809.13,2025-07-02,Analyst_C,Validated
+PRD40648,Green Tea Bags 25ct,Food & Beverage,Can,None Listed,7156.67,2025-01-19,Analyst_C,Validated
+PRD40649,Multi-Surface Cleaner 500ml,Home Care,Tube,Organic,1000.92,2025-10-10,Analyst_D,Validated
+PRD40650,Green Tea Bags 25ct,Personal Care,Sachet,Organic,1098.15,2025-05-04,Analyst_B,Validated
+PRD40651,Hydrating Face Wash 100ml,Personal Care,Bottle,100% Natural,124.42,2025-02-10,Analyst_D,Validated
+PRD40652,Cold Pressed Coconut Oil 500ml,Food & Beverage,Bottle,Organic,639.39,2025-09-30,Analyst_D,Validated
+PRD40653,Premium Basmati Rice 5kg,Food & Beverage,Pouch,None Listed,336.45,2025-04-11,Analyst_A,Validated
+PRD40654,Body Lotion 200ml,Personal Care,Jar,Paraben Free,430.84,2025-01-02,Analyst_D,Validated
+PRD40655,Whitening Toothpaste 80g,Personal Care,Box,Cruelty Free,1049.25,2025-02-11,Analyst_C,Validated
+PRD40656,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,No Added Sugar,742.08,2025-08-11,Analyst_A,Validated
+PRD40657,Instant Noodles 70g,Food & Beverage,Spray Bottle,Dermatologically Tested,197.18,2025-10-12,Analyst_A,Validated
+PRD40658,Oats Breakfast Cereal 500g,Food & Beverage,Sachet,No Added Sugar,321.84,2025-02-19,Analyst_B,Validated
+PRD40659,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Organic,291.46,2025-07-26,Analyst_C,Pending Review
+PRD40660,Multi-Surface Cleaner 500ml,Home Care,Bottle,Eco-Friendly Packaging,1018.21,2025-03-25,Analyst_D,Validated
+PRD40661,Greek Yogurt 400g,Food & Beverage,Spray Bottle,100% Natural,451.98,2025-06-07,Analyst_A,Flagged
+PRD40662,Oats Breakfast Cereal 500g,Food & Beverage,Tube,Eco-Friendly Packaging,1002.1,2025-09-10,Analyst_A,Validated
+PRD40663,Anti-Dandruff Shampoo 340ml,Personal Care,Jar,100% Natural,438.02,2025-01-15,Analyst_D,Validated
+PRD40664,Greek Yogurt 400g,Food & Beverage,Pouch,Vegan,364.51,2025-10-12,Analyst_A,Validated
+PRD40665,Hydrating Face Wash 100ml,Personal Care,Bottle,Gluten Free,865.99,2025-10-24,Analyst_D,Validated
+PRD40666,Energy Drink 250ml,Food & Beverage,Tube,Organic,611.11,2025-05-14,Analyst_A,Flagged
+PRD40667,Hand Sanitizer Gel 100ml,Health & Wellness,Pouch,100% Natural,925.57,2025-01-20,Analyst_B,Validated
+PRD40668,Multi-Surface Cleaner 500ml,Home Care,Box,None Listed,7536.54,2025-01-04,Analyst_B,Validated
+PRD40669,Energy Drink 250ml,Baby Care,Sachet,Dermatologically Tested,508.39,2025-06-24,Analyst_B,Validated
+PRD40670,Instant Noodles 70g,Food & Beverage,Bottle,100% Natural,628.09,2025-06-29,Analyst_A,Validated
+PRD40671,Baby Wipes 80ct,Baby Care,Spray Bottle,No Added Sugar,445.63,2025-06-14,Analyst_A,Validated
+PRD40672,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Cruelty Free,267.6,2025-09-15,Analyst_C,Validated
+PRD40673,Air Freshener Spray 300ml,Home Care,Sachet,None Listed,229.32,2025-10-26,Analyst_A,Validated
+PRD40674,Hand Sanitizer Gel 100ml,Health & Wellness,Can,Paraben Free,1062.83,2025-09-23,Analyst_C,Validated
+PRD40675,Protein Bar 60g,Health & Wellness,Jar,Organic,828.47,2025-10-21,Analyst_A,Flagged
+PRD40676,Multi-Surface Cleaner 500ml,Home Care,Pouch,Vegan,462.46,2025-03-09,Analyst_D,Validated
+PRD40677,Anti-Dandruff Shampoo 340ml,Personal Care,Box,No Added Sugar,7061.0,2025-02-24,Analyst_B,Validated
+PRD40678,Hand Sanitizer Gel 100ml,Health & Wellness,Bottle,Cruelty Free,864.96,2025-01-01,Analyst_B,Validated
+PRD40679,Protein Bar 60g,Health & Wellness,Box,Vegan,64.7,2025-05-17,Analyst_B,Validated
+PRD40680,Air Freshener Spray 300ml,Home Care,Bottle,None Listed,1014.21,2025-02-23,Analyst_C,Validated
+PRD40681,Hydrating Face Wash 100ml,Personal Care,Can,Gluten Free,862.68,2025-06-25,Analyst_C,Pending Review
+PRD40682,Instant Noodles 70g,Food & Beverage,Box,Paraben Free,790.02,2025-09-12,Analyst_B,Flagged
+PRD40683,Whitening Toothpaste 80g,Personal Care,Box,100% Natural,907.81,2025-06-05,Analyst_B,Validated
+PRD40684,Oats Breakfast Cereal 500g,Food & Beverage,Jar,None Listed,642.24,2025-10-04,Analyst_C,Validated
+PRD40685,Oats Breakfast Cereal 500g,Food & Beverage,Can,Organic,963.62,2025-04-27,Analyst_D,Validated
+PRD40686,Premium Basmati Rice 5kg,Food & Beverage,Pouch,No Added Sugar,955.09,2025-08-05,Analyst_D,Flagged
+PRD40687,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Vegan,944.24,2025-01-14,Analyst_D,Pending Review
+PRD40688,Baby Wipes 80ct,Baby Care,Box,None Listed,463.52,2025-01-23,Analyst_A,Validated
+PRD40689,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,Paraben Free,77.3,2025-07-25,Analyst_D,Validated
+PRD40690,Greek Yogurt 400g,Food & Beverage,Bottle,None Listed,733.84,2025-05-07,Analyst_B,Validated
+PRD40691,Dishwashing Liquid 750ml,Home Care,Jar,No Added Sugar,132.5,2025-02-28,Analyst_D,Validated
+PRD40692,Whitening Toothpaste 80g,Personal Care,Box,Sulfate Free,901.88,2025-01-10,Analyst_D,Validated
+PRD40693,Herbal Soap 75g,Personal Care,Jar,None Listed,166.95,2025-07-05,Analyst_D,Validated
+PRD40694,Dishwashing Liquid 750ml,Home Care,Tube,100% Natural,539.3,2025-04-15,Analyst_B,Pending Review
+PRD40695,Air Freshener Spray 300ml,Home Care,Pouch,None Listed,281.48,2025-10-26,Analyst_B,Flagged
+PRD40696,Greek Yogurt 400g,Health & Wellness,Pouch,Gluten Free,744.35,2025-03-22,Analyst_D,Validated
+PRD40697,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Dermatologically Tested,252.23,2025-02-08,Analyst_A,Pending Review
+PRD40698,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Organic,8597.53,2025-04-03,Analyst_C,Pending Review
+PRD40699,Dishwashing Liquid 750ml,Home Care,Tube,Vegan,920.64,2025-02-23,Analyst_B,Validated
+PRD40700,Fabric Softener 1L,Home Care,Tube,Paraben Free,9576.14,2025-09-01,Analyst_B,Validated
+PRD40701,Fabric Softener 1L,Home Care,Sachet,Vegan,899.38,2025-03-11,Analyst_A,Validated
+PRD40702,Protein Bar 60g,Health & Wellness,Box,Paraben Free,499.1,2025-08-25,Analyst_B,Validated
+PRD40703,Dishwashing Liquid 750ml,Home Care,Pouch,Cruelty Free,783.02,2025-05-24,Analyst_D,Validated
+PRD40704,Hand Sanitizer Gel 100ml,Health & Wellness,Spray Bottle,Sulfate Free,958.33,2025-02-14,Analyst_B,Validated
+PRD40705,Air Freshener Spray 300ml,Home Care,Box,Dermatologically Tested,612.85,2025-04-01,Analyst_D,Pending Review
+PRD40706,Whitening Toothpaste 80g,Personal Care,Tube,None Listed,1002.8,2025-01-09,Analyst_D,Validated
+PRD40707,Whitening Toothpaste 80g,Personal Care,Sachet,No Added Sugar,486.8,2025-09-21,Analyst_C,Validated
+PRD40708,Hydrating Face Wash 100ml,Personal Care,Spray Bottle,None Listed,577.67,2025-09-29,Analyst_D,Validated
+PRD40709,Premium Basmati Rice 5kg,Food & Beverage,Spray Bottle,Gluten Free,751.94,2025-09-15,Analyst_D,Validated
+PRD40710,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Vegan,740.52,2025-03-10,Analyst_A,Validated
+PRD40711,Green Tea Bags 25ct,Food & Beverage,Sachet,100% Natural,1099.37,2025-01-17,Analyst_B,Validated
+PRD40712,Dishwashing Liquid 750ml,Home Care,Tube,Dermatologically Tested,429.92,2025-02-12,Analyst_B,Flagged
+PRD40713,Premium Basmati Rice 5kg,Food & Beverage,Bottle,Paraben Free,1055.82,2025-06-22,Analyst_B,Validated
+PRD40714,Cold Pressed Coconut Oil 500ml,Food & Beverage,Pouch,Gluten Free,931.07,2025-10-16,Analyst_D,Validated
+PRD40715,Body Lotion 200ml,Personal Care,Bottle,Eco-Friendly Packaging,450.51,2025-02-15,Analyst_A,Flagged
+PRD40716,Air Freshener Spray 300ml,Home Care,Sachet,No Added Sugar,152.04,2025-10-07,Analyst_B,Validated
+PRD40717,Herbal Soap 75g,Personal Care,Jar,Eco-Friendly Packaging,204.78,2025-01-30,Analyst_D,Validated
+PRD40718,Multi-Surface Cleaner 500ml,Home Care,Sachet,Cruelty Free,720.67,2025-05-19,Analyst_D,Validated
+PRD40719,Hand Sanitizer Gel 100ml,Health & Wellness,Can,Gluten Free,490.65,2025-07-06,Analyst_C,Validated
+PRD40720,Hydrating Face Wash 100ml,Personal Care,Sachet,Sulfate Free,970.95,2025-05-11,Analyst_D,Validated
+PRD40721,Multi-Surface Cleaner 500ml,Home Care,Spray Bottle,Dermatologically Tested,495.46,2025-01-03,Analyst_C,Validated
+PRD40722,Herbal Soap 75g,Personal Care,Box,Vegan,533.77,2025-06-28,Analyst_B,Validated
+PRD40723,Instant Noodles 70g,Food & Beverage,Box,Gluten Free,518.79,2025-01-06,Analyst_D,Validated
+PRD40724,Instant Noodles 70g,Food & Beverage,Can,None Listed,912.99,2025-07-06,Analyst_B,Validated
+PRD40725,Herbal Soap 75g,Personal Care,Box,Gluten Free,1067.24,2025-02-01,Analyst_A,Validated
+PRD40726,Multi-Surface Cleaner 500ml,Home Care,Jar,Gluten Free,1033.39,2025-01-08,Analyst_B,Validated
+PRD40727,Anti-Dandruff Shampoo 340ml,Personal Care,Box,None Listed,780.34,2025-01-14,Analyst_B,Pending Review
+PRD40728,Dishwashing Liquid 750ml,Home Care,Tube,No Added Sugar,616.66,2025-03-26,Analyst_B,Flagged
+PRD40729,Multi-Surface Cleaner 500ml,Home Care,Sachet,No Added Sugar,834.82,2025-08-10,Analyst_C,Validated
+PRD40730,Herbal Soap 75g,Personal Care,Can,Eco-Friendly Packaging,73.21,2025-04-13,Analyst_A,Validated
+PRD40731,Protein Bar 60g,Health & Wellness,Can,Gluten Free,377.76,2025-06-10,Analyst_A,Validated
+PRD40732,Baby Wipes 80ct,Baby Care,Bottle,Dermatologically Tested,921.61,2025-07-07,Analyst_A,Validated
+PRD40733,Oats Breakfast Cereal 500g,Food & Beverage,Box,Sulfate Free,385.22,2025-06-02,Analyst_B,Validated
+PRD40734,Cold Pressed Coconut Oil 500ml,Food & Beverage,Spray Bottle,Eco-Friendly Packaging,1196.46,2025-08-29,Analyst_D,Flagged
+PRD40735,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,Sulfate Free,838.36,2025-01-20,Analyst_D,Pending Review
+PRD40736,Greek Yogurt 400g,Food & Beverage,Tube,Dermatologically Tested,1137.82,2025-05-09,Analyst_C,Validated
+PRD40737,Cold Pressed Coconut Oil 500ml,Food & Beverage,Sachet,Vegan,5061.94,2025-02-19,Analyst_D,Validated
+PRD40738,Green Tea Bags 25ct,Food & Beverage,Bottle,None Listed,468.9,2025-09-05,Analyst_C,Validated
+PRD40739,Dishwashing Liquid 750ml,Home Care,Tube,100% Natural,454.36,2025-08-01,Analyst_D,Validated
+PRD40740,Hydrating Face Wash 100ml,Personal Care,Can,Eco-Friendly Packaging,868.56,2025-05-17,Analyst_A,Validated
+PRD40741,Protein Bar 60g,Health & Wellness,Can,Sulfate Free,394.33,2025-04-29,Analyst_C,Validated
+PRD40742,Fabric Softener 1L,Home Care,Bottle,None Listed,6547.19,2025-09-21,Analyst_B,Validated
+PRD40743,Body Lotion 200ml,Personal Care,Box,Eco-Friendly Packaging,1083.39,2025-07-06,Analyst_B,Validated
+PRD40744,Sunscreen SPF50 50ml,Personal Care,Spray Bottle,Sulfate Free,874.6,2025-06-24,Analyst_C,Validated
+PRD40745,Protein Bar 60g,Health & Wellness,Bottle,100% Natural,734.82,2025-04-14,Analyst_B,Validated
+PRD40746,Energy Drink 250ml,Food & Beverage,Bottle,Vegan,726.9,2025-08-31,Analyst_C,Validated
+PRD40747,Body Lotion 200ml,Personal Care,Pouch,No Added Sugar,179.0,2025-01-20,Analyst_D,Validated
+PRD40748,Hydrating Face Wash 100ml,Personal Care,Spray Bottle,Eco-Friendly Packaging,979.02,2025-10-21,Analyst_B,Validated
+PRD40749,Multi-Surface Cleaner 500ml,Home Care,Box,Gluten Free,782.98,2025-02-06,Analyst_C,Validated
+PRD40750,Cold Pressed Coconut Oil 500ml,Food & Beverage,Can,Vegan,871.75,2025-03-31,Analyst_C,Validated
+PRD40751,Multi-Surface Cleaner 500ml,Home Care,Pouch,Organic,377.45,2025-01-15,Analyst_B,Validated
+PRD40752,Body Lotion 200ml,Personal Care,Box,Dermatologically Tested,294.73,2025-08-26,Analyst_D,Validated
+PRD40753,Protein Bar 60g,Health & Wellness,Tube,Sulfate Free,945.94,2025-05-29,Analyst_C,Pending Review
+PRD40754,Sunscreen SPF50 50ml,Personal Care,Jar,Organic,271.05,2025-06-28,Analyst_A,Validated
+PRD40755,Dishwashing Liquid 750ml,Home Care,Pouch,100% Natural,276.98,2025-05-23,Analyst_A,Validated
+PRD40756,Hydrating Face Wash 100ml,Personal Care,Bottle,None Listed,8398.32,2025-05-18,Analyst_A,Validated
+PRD40757,Instant Noodles 70g,Food & Beverage,Pouch,Sulfate Free,1150.47,2025-09-23,Analyst_A,Validated
+PRD40758,Dishwashing Liquid 750ml,Home Care,Box,Eco-Friendly Packaging,995.83,2025-10-06,Analyst_B,Validated
+PRD40759,Herbal Soap 75g,Personal Care,Spray Bottle,100% Natural,271.11,2025-06-08,Analyst_B,Validated
+PRD40760,Whitening Toothpaste 80g,Personal Care,Jar,Cruelty Free,832.22,2025-05-02,Analyst_C,Validated
+PRD40761,Cold Pressed Coconut Oil 500ml,Food & Beverage,Pouch,Cruelty Free,1046.85,2025-04-21,Analyst_C,Validated
+PRD40762,Oats Breakfast Cereal 500g,Food & Beverage,Sachet,100% Natural,377.13,2025-04-30,Analyst_C,Validated
+PRD40763,Premium Basmati Rice 5kg,Food & Beverage,Tube,No Added Sugar,174.85,2025-08-17,Analyst_A,Flagged
+PRD40764,Anti-Dandruff Shampoo 340ml,Personal Care,Bottle,Eco-Friendly Packaging,1180.21,2025-07-30,Analyst_B,Validated
+PRD40765,Dishwashing Liquid 750ml,Personal Care,Spray Bottle,Eco-Friendly Packaging,353.45,2025-07-16,Analyst_C,Flagged
+PRD40766,Herbal Soap 75g,Personal Care,Bottle,Vegan,243.67,2025-04-24,Analyst_D,Validated
+PRD40767,Hydrating Face Wash 100ml,Personal Care,Spray Bottle,Vegan,502.51,2025-07-05,Analyst_D,Validated
+PRD40768,Green Tea Bags 25ct,Food & Beverage,Box,Cruelty Free,546.38,2025-06-25,Analyst_A,Validated
+PRD40769,Energy Drink 250ml,Food & Beverage,Bottle,None Listed,58.85,2025-03-27,Analyst_B,Validated
+PRD40770,Oats Breakfast Cereal 500g,Food & Beverage,Bottle,Paraben Free,1042.81,2025-08-27,Analyst_A,Validated
+PRD40771,Anti-Dandruff Shampoo 340ml,Personal Care,Bottle,Organic,205.25,2025-07-25,Analyst_B,Pending Review
+PRD40772,Sunscreen SPF50 50ml,Personal Care,Box,Vegan,425.99,2025-09-25,Analyst_C,Validated
+PRD40773,Anti-Dandruff Shampoo 340ml,Personal Care,Spray Bottle,Cruelty Free,331.4,2025-09-12,Analyst_D,Validated
+PRD40774,Baby Wipes 80ct,Baby Care,Sachet,Sulfate Free,269.12,2025-02-24,Analyst_A,Flagged
+PRD40775,Body Lotion 200ml,Personal Care,Can,Vegan,1040.41,2025-07-22,Analyst_A,Validated
+PRD40776,Protein Bar 60g,Health & Wellness,Jar,Gluten Free,140.42,2025-04-11,Analyst_A,Flagged
+PRD40777,Premium Basmati Rice 5kg,Food & Beverage,Box,Dermatologically Tested,1129.28,2025-02-01,Analyst_A,Validated
+PRD40778,Protein Bar 60g,Food & Beverage,Sachet,Dermatologically Tested,243.26,2025-05-26,Analyst_C,Validated
+PRD40779,Premium Basmati Rice 5kg,Food & Beverage,Sachet,Gluten Free,5784.4,2025-09-17,Analyst_B,Validated
+PRD40780,Instant Noodles 70g,Food & Beverage,Box,100% Natural,220.83,2025-04-10,Analyst_C,Pending Review
+PRD40781,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Sulfate Free,841.2,2025-03-12,Analyst_D,Validated
+PRD40782,Sunscreen SPF50 50ml,Personal Care,Box,Sulfate Free,891.48,2025-08-18,Analyst_C,Validated
+PRD40783,Air Freshener Spray 300ml,Home Care,Pouch,Gluten Free,1078.36,2025-09-28,Analyst_C,Validated
+PRD40784,Green Tea Bags 25ct,Food & Beverage,Can,None Listed,684.14,2025-01-30,Analyst_A,Validated
+PRD40785,Baby Wipes 80ct,Baby Care,Tube,Eco-Friendly Packaging,1182.09,2025-06-19,Analyst_A,Pending Review
+PRD40786,Hydrating Face Wash 100ml,Personal Care,Sachet,Paraben Free,241.55,2025-09-06,Analyst_A,Validated
+PRD40787,Dishwashing Liquid 750ml,Home Care,Bottle,Paraben Free,156.3,2025-07-14,Analyst_C,Validated
+PRD40788,Protein Bar 60g,Health & Wellness,Pouch,Organic,608.02,2025-01-01,Analyst_C,Validated
+PRD40789,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Vegan,162.07,2025-06-05,Analyst_A,Pending Review
+PRD40790,Green Tea Bags 25ct,Food & Beverage,Sachet,Cruelty Free,815.37,2025-04-25,Analyst_C,Validated
+PRD40791,Energy Drink 250ml,Food & Beverage,Sachet,None Listed,351.37,2025-07-17,Analyst_A,Validated
+PRD40792,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Dermatologically Tested,1153.45,2025-02-04,Analyst_B,Validated
+PRD40793,Energy Drink 250ml,Food & Beverage,Sachet,None Listed,607.76,2025-05-13,Analyst_D,Validated
+PRD40794,Energy Drink 250ml,Food & Beverage,Jar,Eco-Friendly Packaging,897.53,2025-08-09,Analyst_C,Validated
+PRD40795,Fabric Softener 1L,Personal Care,Bottle,100% Natural,165.29,2025-06-18,Analyst_B,Validated
+PRD40796,Energy Drink 250ml,Food & Beverage,Can,Eco-Friendly Packaging,245.67,2025-02-21,Analyst_B,Validated
+PRD40797,Cold Pressed Coconut Oil 500ml,Food & Beverage,Spray Bottle,Cruelty Free,1073.53,2025-07-04,Analyst_D,Pending Review
+PRD40798,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,Paraben Free,725.22,2025-06-29,Analyst_C,Validated
+PRD40799,Protein Bar 60g,Health & Wellness,Can,No Added Sugar,395.55,2025-07-21,Analyst_B,Validated
+PRD40800,Dishwashing Liquid 750ml,Home Care,Spray Bottle,Eco-Friendly Packaging,787.59,2025-07-28,Analyst_B,Validated
+PRD40801,Dishwashing Liquid 750ml,Home Care,Bottle,Eco-Friendly Packaging,201.23,2025-05-20,Analyst_D,Validated
+PRD40802,Sunscreen SPF50 50ml,Personal Care,Pouch,Vegan,1118.27,2025-08-22,Analyst_B,Validated
+PRD40803,Whitening Toothpaste 80g,Personal Care,Box,Gluten Free,280.58,2025-06-12,Analyst_D,Validated
+PRD40804,Cold Pressed Coconut Oil 500ml,Food & Beverage,Bottle,Cruelty Free,340.04,2025-02-23,Analyst_D,Flagged
+PRD40805,Air Freshener Spray 300ml,Home Care,Tube,No Added Sugar,1038.28,2025-08-09,Analyst_B,Validated
+PRD40806,Baby Wipes 80ct,Baby Care,Jar,Dermatologically Tested,1079.98,2025-09-06,Analyst_C,Pending Review
+PRD40807,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Dermatologically Tested,916.01,2025-08-12,Analyst_D,Validated
+PRD40808,Premium Basmati Rice 5kg,Food & Beverage,Bottle,None Listed,316.6,2025-04-16,Analyst_B,Flagged
+PRD40809,Baby Wipes 80ct,Baby Care,Box,Gluten Free,1005.75,2025-10-12,Analyst_D,Validated
+PRD40810,Sunscreen SPF50 50ml,Personal Care,Can,None Listed,484.26,2025-06-29,Analyst_B,Validated
+PRD40811,Cold Pressed Coconut Oil 500ml,Food & Beverage,Pouch,None Listed,940.56,2025-05-28,Analyst_D,Validated
+PRD40812,Greek Yogurt 400g,Food & Beverage,Can,Cruelty Free,8517.92,2025-06-03,Analyst_D,Validated
+PRD40813,Cold Pressed Coconut Oil 500ml,Food & Beverage,Pouch,Paraben Free,1131.69,2025-07-14,Analyst_D,Validated
+PRD40814,Instant Noodles 70g,Food & Beverage,Pouch,None Listed,946.16,2025-05-21,Analyst_B,Validated
+PRD40815,Fabric Softener 1L,Home Care,Jar,Organic,778.61,2025-06-21,Analyst_A,Validated
+PRD40816,Protein Bar 60g,Personal Care,Spray Bottle,Gluten Free,191.68,2025-04-06,Analyst_C,Validated
+PRD40817,Oats Breakfast Cereal 500g,Food & Beverage,Jar,Cruelty Free,47.43,2025-10-27,Analyst_B,Flagged
+PRD40818,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,Cruelty Free,707.85,2025-03-07,Analyst_C,Validated
+PRD40819,Green Tea Bags 25ct,Food & Beverage,Tube,Cruelty Free,960.02,2025-04-24,Analyst_D,Validated
+PRD40820,Multi-Surface Cleaner 500ml,Home Care,Box,Sulfate Free,767.24,2025-10-10,Analyst_A,Validated
+PRD40821,Multi-Surface Cleaner 500ml,Home Care,Can,Organic,586.18,2025-04-12,Analyst_A,Validated
+PRD40822,Sunscreen SPF50 50ml,Personal Care,Sachet,Sulfate Free,982.96,2025-05-15,Analyst_C,Flagged
+PRD40823,Baby Wipes 80ct,Baby Care,Pouch,Sulfate Free,686.53,2025-02-08,Analyst_B,Validated
+PRD40824,Anti-Dandruff Shampoo 340ml,Personal Care,Jar,Eco-Friendly Packaging,657.97,2025-08-22,Analyst_C,Validated
+PRD40825,Dishwashing Liquid 750ml,Home Care,Box,Paraben Free,52.04,2025-01-19,Analyst_A,Validated
+PRD40826,Herbal Soap 75g,Personal Care,Sachet,Sulfate Free,649.03,2025-07-26,Analyst_B,Validated
+PRD40827,Cold Pressed Coconut Oil 500ml,Food & Beverage,Bottle,Dermatologically Tested,720.19,2025-07-08,Analyst_A,Validated
+PRD40828,Baby Wipes 80ct,Baby Care,Jar,Organic,278.5,2025-03-17,Analyst_B,Pending Review
+PRD40829,Whitening Toothpaste 80g,Personal Care,Tube,Vegan,116.44,2025-07-11,Analyst_A,Validated
+PRD40830,Greek Yogurt 400g,Food & Beverage,Pouch,Organic,998.42,2025-07-09,Analyst_A,Validated
+PRD40831,Hydrating Face Wash 100ml,Personal Care,Can,Paraben Free,762.74,2025-08-21,Analyst_D,Validated
+PRD40832,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,Cruelty Free,950.84,2025-06-07,Analyst_B,Pending Review
+PRD40833,Whitening Toothpaste 80g,Personal Care,Sachet,Cruelty Free,673.96,2025-10-06,Analyst_A,Validated
+PRD40834,Instant Noodles 70g,Food & Beverage,Tube,Dermatologically Tested,645.09,2025-09-05,Analyst_A,Validated
+PRD40835,Cold Pressed Coconut Oil 500ml,Food & Beverage,Jar,Sulfate Free,5733.12,2025-04-27,Analyst_C,Validated
+PRD40836,Hand Sanitizer Gel 100ml,Health & Wellness,Pouch,Eco-Friendly Packaging,198.88,2025-01-14,Analyst_C,Pending Review
+PRD40837,Air Freshener Spray 300ml,Home Care,Box,Organic,548.39,2025-07-08,Analyst_D,Validated
+PRD40838,Premium Basmati Rice 5kg,Baby Care,Pouch,Cruelty Free,270.48,2025-01-12,Analyst_C,Pending Review
+PRD40839,Fabric Softener 1L,Home Care,Sachet,Gluten Free,780.62,2025-04-18,Analyst_A,Validated
+PRD40840,Dishwashing Liquid 750ml,Home Care,Tube,None Listed,85.27,2025-08-13,Analyst_D,Validated
+PRD40841,Hydrating Face Wash 100ml,Personal Care,Jar,None Listed,329.32,2025-02-28,Analyst_D,Flagged
+PRD40842,Energy Drink 250ml,Food & Beverage,Jar,None Listed,1023.54,2025-08-21,Analyst_A,Validated
+PRD40843,Air Freshener Spray 300ml,Home Care,Jar,No Added Sugar,6368.79,2025-07-29,Analyst_D,Validated
+PRD40844,Baby Wipes 80ct,Baby Care,Spray Bottle,Paraben Free,365.71,2025-08-14,Analyst_A,Validated
+PRD40845,Body Lotion 200ml,Personal Care,Jar,None Listed,672.81,2025-01-07,Analyst_B,Validated
+PRD40846,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,Gluten Free,811.54,2025-06-19,Analyst_D,Validated
+PRD40847,Sunscreen SPF50 50ml,Personal Care,Sachet,No Added Sugar,422.45,2025-08-30,Analyst_B,Validated
+PRD40848,Hand Sanitizer Gel 100ml,Health & Wellness,Bottle,Sulfate Free,181.53,2025-03-30,Analyst_B,Validated
+PRD40849,Sunscreen SPF50 50ml,Personal Care,Pouch,No Added Sugar,524.09,2025-07-04,Analyst_D,Flagged
+PRD40850,Oats Breakfast Cereal 500g,Food & Beverage,Tube,Cruelty Free,1062.86,2025-06-16,Analyst_B,Validated
+PRD40851,Air Freshener Spray 300ml,Home Care,Spray Bottle,Organic,223.82,2025-10-03,Analyst_D,Validated
+PRD40852,Baby Wipes 80ct,Baby Care,Sachet,No Added Sugar,638.41,2025-04-13,Analyst_A,Validated
+PRD40853,Body Lotion 200ml,Personal Care,Spray Bottle,Eco-Friendly Packaging,1027.08,2025-02-12,Analyst_D,Validated
+PRD40854,Baby Wipes 80ct,Baby Care,Jar,Sulfate Free,171.93,2025-05-28,Analyst_C,Pending Review
+PRD40855,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Sulfate Free,266.95,2025-05-27,Analyst_C,Validated
+PRD40856,Multi-Surface Cleaner 500ml,Home Care,Can,Cruelty Free,782.5,2025-01-05,Analyst_D,Validated
+PRD40857,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Paraben Free,504.09,2025-04-23,Analyst_A,Validated
+PRD40858,Herbal Soap 75g,Personal Care,Tube,Eco-Friendly Packaging,675.96,2025-08-28,Analyst_B,Validated
+PRD40859,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,Cruelty Free,986.02,2025-09-10,Analyst_A,Validated
+PRD40860,Instant Noodles 70g,Food & Beverage,Sachet,Vegan,922.43,2025-10-13,Analyst_D,Validated
+PRD40861,Hand Sanitizer Gel 100ml,Health & Wellness,Spray Bottle,Paraben Free,1165.02,2025-04-12,Analyst_C,Validated
+PRD40862,Herbal Soap 75g,Personal Care,Sachet,100% Natural,1118.61,2025-09-11,Analyst_C,Validated
+PRD40863,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,None Listed,783.7,2025-06-12,Analyst_D,Validated
+PRD40864,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Paraben Free,599.58,2025-03-19,Analyst_B,Validated
+PRD40865,Body Lotion 200ml,Personal Care,Pouch,Organic,465.04,2025-10-17,Analyst_D,Validated
+PRD40866,Green Tea Bags 25ct,Food & Beverage,Box,Gluten Free,583.22,2025-05-18,Analyst_A,Pending Review
+PRD40867,Dishwashing Liquid 750ml,Home Care,Box,No Added Sugar,6101.42,2025-02-25,Analyst_D,Validated
+PRD40868,Oats Breakfast Cereal 500g,Food & Beverage,Can,100% Natural,378.27,2025-08-12,Analyst_A,Validated
+PRD40869,Body Lotion 200ml,Personal Care,Pouch,Organic,631.87,2025-01-31,Analyst_A,Validated
+PRD40870,Protein Bar 60g,Health & Wellness,Box,Eco-Friendly Packaging,133.91,2025-04-23,Analyst_B,Validated
+PRD40871,Green Tea Bags 25ct,Food & Beverage,Pouch,Gluten Free,952.1,2025-01-05,Analyst_A,Validated
+PRD40872,Energy Drink 250ml,Food & Beverage,Sachet,Gluten Free,119.47,2025-05-10,Analyst_C,Validated
+PRD40873,Hand Sanitizer Gel 100ml,Health & Wellness,Sachet,Organic,771.76,2025-09-13,Analyst_B,Flagged
+PRD40874,Oats Breakfast Cereal 500g,Food & Beverage,Tube,None Listed,501.84,2025-08-25,Analyst_A,Validated
+PRD40875,Sunscreen SPF50 50ml,Personal Care,Can,Vegan,428.85,2025-07-10,Analyst_A,Validated
+PRD40876,Green Tea Bags 25ct,Food & Beverage,Jar,None Listed,887.04,2025-07-11,Analyst_C,Validated
+PRD40877,Fabric Softener 1L,Home Care,Sachet,Gluten Free,232.06,2025-02-10,Analyst_B,Flagged
+PRD40878,Cold Pressed Coconut Oil 500ml,Food & Beverage,Sachet,No Added Sugar,1006.62,2025-02-01,Analyst_C,Validated
+PRD40879,Air Freshener Spray 300ml,Home Care,Bottle,Vegan,247.2,2025-01-29,Analyst_D,Pending Review
+PRD40880,Instant Noodles 70g,Food & Beverage,Can,Eco-Friendly Packaging,869.05,2025-08-30,Analyst_B,Validated
+PRD40881,Premium Basmati Rice 5kg,Food & Beverage,Box,Sulfate Free,648.38,2025-04-22,Analyst_D,Validated
+PRD40882,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Organic,376.79,2025-01-06,Analyst_B,Pending Review
+PRD40883,Sunscreen SPF50 50ml,Personal Care,Pouch,Vegan,1063.98,2025-04-12,Analyst_A,Validated
+PRD40884,Anti-Dandruff Shampoo 340ml,Health & Wellness,Tube,None Listed,148.67,2025-01-01,Analyst_D,Validated
+PRD40885,Energy Drink 250ml,Food & Beverage,Tube,None Listed,1083.52,2025-01-04,Analyst_A,Pending Review
+PRD40886,Energy Drink 250ml,Food & Beverage,Jar,Sulfate Free,54.72,2025-03-20,Analyst_D,Validated
+PRD40887,Air Freshener Spray 300ml,Home Care,Bottle,Dermatologically Tested,390.78,2025-08-28,Analyst_A,Validated
+PRD40888,Energy Drink 250ml,Food & Beverage,Sachet,Eco-Friendly Packaging,534.91,2025-05-10,Analyst_C,Validated
+PRD40889,Green Tea Bags 25ct,Food & Beverage,Spray Bottle,Sulfate Free,367.96,2025-07-30,Analyst_B,Validated
+PRD40890,Whitening Toothpaste 80g,Personal Care,Sachet,None Listed,1062.79,2025-04-27,Analyst_A,Validated
+PRD40891,Green Tea Bags 25ct,Food & Beverage,Pouch,No Added Sugar,645.63,2025-01-21,Analyst_D,Validated
+PRD40892,Multi-Surface Cleaner 500ml,Home Care,Pouch,None Listed,900.7,2025-08-30,Analyst_B,Validated
+PRD40893,Baby Wipes 80ct,Baby Care,Jar,Paraben Free,80.36,2025-05-08,Analyst_B,Validated
+PRD40894,Multi-Surface Cleaner 500ml,Home Care,Box,Sulfate Free,785.61,2025-07-10,Analyst_D,Validated
+PRD40895,Green Tea Bags 25ct,Food & Beverage,Bottle,None Listed,240.0,2025-08-25,Analyst_B,Validated
+PRD40896,Cold Pressed Coconut Oil 500ml,Food & Beverage,Tube,100% Natural,991.36,2025-06-09,Analyst_C,Pending Review
+PRD40897,Protein Bar 60g,Health & Wellness,Spray Bottle,Eco-Friendly Packaging,420.58,2025-01-23,Analyst_A,Validated
+PRD40898,Energy Drink 250ml,Food & Beverage,Tube,Gluten Free,912.65,2025-03-23,Analyst_B,Validated
+PRD40899,Oats Breakfast Cereal 500g,Food & Beverage,Spray Bottle,No Added Sugar,1091.47,2025-01-16,Analyst_C,Validated
+PRD40900,Whitening Toothpaste 80g,Personal Care,Bottle,Sulfate Free,666.1,2025-06-20,Analyst_C,Validated
+PRD40901,Premium Basmati Rice 5kg,Food & Beverage,Bottle,None Listed,226.24,2025-09-02,Analyst_C,Pending Review
+PRD40902,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,Gluten Free,1157.58,2025-03-20,Analyst_B,Validated
+PRD40903,Protein Bar 60g,Health & Wellness,Tube,Eco-Friendly Packaging,221.99,2025-10-05,Analyst_B,Validated
+PRD40904,Fabric Softener 1L,Home Care,Sachet,100% Natural,452.95,2025-05-04,Analyst_A,Validated
+PRD40905,Fabric Softener 1L,Home Care,Can,Gluten Free,706.6,2025-02-28,Analyst_B,Flagged
+PRD40906,Herbal Soap 75g,Personal Care,Jar,None Listed,904.23,2025-06-05,Analyst_A,Validated
+PRD40907,Multi-Surface Cleaner 500ml,Home Care,Box,None Listed,912.48,2025-07-29,Analyst_C,Validated
+PRD40908,Dishwashing Liquid 750ml,Home Care,Can,Cruelty Free,1006.26,2025-01-02,Analyst_C,Validated
+PRD40909,Sunscreen SPF50 50ml,Personal Care,Tube,Organic,1013.94,2025-01-08,Analyst_C,Flagged
+PRD40910,Green Tea Bags 25ct,Food & Beverage,Jar,Paraben Free,265.59,2025-08-03,Analyst_B,Validated
+PRD40911,Dishwashing Liquid 750ml,Home Care,Box,Vegan,318.97,2025-05-23,Analyst_C,Validated
+PRD40912,Instant Noodles 70g,Food & Beverage,Bottle,Eco-Friendly Packaging,1109.34,2025-07-19,Analyst_C,Pending Review
+PRD40913,Multi-Surface Cleaner 500ml,Home Care,Spray Bottle,Vegan,914.96,2025-05-06,Analyst_C,Validated
+PRD40914,Instant Noodles 70g,Food & Beverage,Sachet,Organic,684.02,2025-10-15,Analyst_D,Validated
+PRD40915,Air Freshener Spray 300ml,Health & Wellness,Spray Bottle,Vegan,672.09,2025-07-12,Analyst_B,Validated
+PRD40916,Air Freshener Spray 300ml,Home Care,Tube,Organic,497.62,2025-06-20,Analyst_C,Validated
+PRD40917,Green Tea Bags 25ct,Food & Beverage,Can,Gluten Free,979.98,2025-06-29,Analyst_C,Validated
+PRD40918,Hand Sanitizer Gel 100ml,Health & Wellness,Bottle,Sulfate Free,903.59,2025-04-14,Analyst_C,Validated
+PRD40919,Body Lotion 200ml,Personal Care,Bottle,No Added Sugar,1041.85,2025-03-03,Analyst_A,Validated
+PRD40920,Baby Wipes 80ct,Baby Care,Box,Vegan,563.71,2025-05-05,Analyst_A,Validated
+PRD40921,Dishwashing Liquid 750ml,Home Care,Pouch,Organic,503.46,2025-02-04,Analyst_C,Validated
+PRD40922,Whitening Toothpaste 80g,Personal Care,Can,Gluten Free,128.24,2025-02-19,Analyst_D,Validated
+PRD40923,Hydrating Face Wash 100ml,Personal Care,Bottle,Dermatologically Tested,1052.1,2025-10-13,Analyst_A,Validated
+PRD40924,Greek Yogurt 400g,Food & Beverage,Can,None Listed,1061.49,2025-06-28,Analyst_A,Validated
+PRD40925,Cold Pressed Coconut Oil 500ml,Food & Beverage,Spray Bottle,100% Natural,563.53,2025-09-27,Analyst_A,Validated
+PRD40926,Anti-Dandruff Shampoo 340ml,Personal Care,Box,No Added Sugar,735.77,2025-06-15,Analyst_B,Validated
+PRD40927,Air Freshener Spray 300ml,Home Care,Can,None Listed,637.36,2025-07-13,Analyst_D,Validated
+PRD40928,Sunscreen SPF50 50ml,Personal Care,Pouch,None Listed,920.71,2025-04-14,Analyst_B,Validated
+PRD40929,Fabric Softener 1L,Home Care,Box,Paraben Free,333.66,2025-07-02,Analyst_D,Validated
+PRD40930,Oats Breakfast Cereal 500g,Food & Beverage,Box,Organic,1133.69,2025-03-26,Analyst_D,Validated
+PRD40931,Herbal Soap 75g,Personal Care,Can,Paraben Free,1023.84,2025-10-06,Analyst_C,Validated
+PRD40932,Baby Wipes 80ct,Baby Care,Bottle,None Listed,248.14,2025-10-19,Analyst_D,Validated
+PRD40933,Fabric Softener 1L,Home Care,Pouch,Paraben Free,484.32,2025-07-29,Analyst_D,Validated
+PRD40934,Green Tea Bags 25ct,Food & Beverage,Jar,Gluten Free,194.95,2025-02-17,Analyst_C,Validated
+PRD40935,Body Lotion 200ml,Personal Care,Jar,Dermatologically Tested,758.6,2025-02-03,Analyst_C,Validated
+PRD40936,Multi-Surface Cleaner 500ml,Home Care,Bottle,Sulfate Free,941.71,2025-05-04,Analyst_C,Validated
+PRD40937,Greek Yogurt 400g,Food & Beverage,Tube,Gluten Free,8790.56,2025-08-28,Analyst_A,Validated
+PRD40938,Protein Bar 60g,Health & Wellness,Pouch,Organic,972.28,2025-07-29,Analyst_C,Validated
+PRD40939,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Paraben Free,1061.83,2025-03-28,Analyst_A,Validated
+PRD40940,Oats Breakfast Cereal 500g,Food & Beverage,Pouch,Eco-Friendly Packaging,396.26,2025-01-05,Analyst_C,Validated
+PRD40941,Air Freshener Spray 300ml,Health & Wellness,Tube,None Listed,1053.81,2025-03-28,Analyst_D,Validated
+PRD40942,Oats Breakfast Cereal 500g,Food & Beverage,Tube,Sulfate Free,137.34,2025-02-23,Analyst_C,Validated
+PRD40943,Herbal Soap 75g,Personal Care,Can,No Added Sugar,892.23,2025-08-14,Analyst_B,Pending Review
+PRD40944,Baby Wipes 80ct,Baby Care,Pouch,None Listed,467.26,2025-03-08,Analyst_B,Validated
+PRD40945,Whitening Toothpaste 80g,Personal Care,Can,No Added Sugar,102.66,2025-03-10,Analyst_B,Validated
+PRD40946,Greek Yogurt 400g,Food & Beverage,Box,Paraben Free,914.76,2025-10-26,Analyst_C,Pending Review
+PRD40947,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,None Listed,276.3,2025-09-09,Analyst_B,Validated
+PRD40948,Green Tea Bags 25ct,Food & Beverage,Sachet,Gluten Free,489.29,2025-10-25,Analyst_B,Flagged
+PRD40949,Dishwashing Liquid 750ml,Home Care,Spray Bottle,None Listed,488.13,2025-03-03,Analyst_D,Validated
+PRD40950,Whitening Toothpaste 80g,Home Care,Box,Organic,200.84,2025-04-13,Analyst_D,Validated
+PRD40951,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,No Added Sugar,1186.88,2025-09-19,Analyst_D,Validated
+PRD40952,Hydrating Face Wash 100ml,Personal Care,Spray Bottle,None Listed,800.81,2025-02-07,Analyst_A,Validated
+PRD40953,Whitening Toothpaste 80g,Personal Care,Bottle,No Added Sugar,5285.53,2025-05-04,Analyst_B,Validated
+PRD40954,Body Lotion 200ml,Baby Care,Box,No Added Sugar,252.37,2025-04-18,Analyst_B,Validated
+PRD40955,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,No Added Sugar,60.54,2025-06-24,Analyst_A,Validated
+PRD40956,Protein Bar 60g,Health & Wellness,Sachet,None Listed,839.12,2025-04-12,Analyst_A,Validated
+PRD40957,Hand Sanitizer Gel 100ml,Health & Wellness,Can,None Listed,340.51,2025-08-16,Analyst_A,Validated
+PRD40958,Oats Breakfast Cereal 500g,Food & Beverage,Box,100% Natural,86.08,2025-09-18,Analyst_C,Validated
+PRD40959,Oats Breakfast Cereal 500g,Food & Beverage,Can,Vegan,398.58,2025-07-13,Analyst_D,Validated
+PRD40960,Oats Breakfast Cereal 500g,Health & Wellness,Box,Organic,805.41,2025-09-30,Analyst_B,Validated
+PRD40961,Anti-Dandruff Shampoo 340ml,Personal Care,Box,Sulfate Free,631.93,2025-01-28,Analyst_C,Validated
+PRD40962,Greek Yogurt 400g,Personal Care,Sachet,None Listed,834.76,2025-01-25,Analyst_D,Validated
+PRD40963,Fabric Softener 1L,Home Care,Can,Paraben Free,1043.11,2025-05-07,Analyst_D,Validated
+PRD40964,Air Freshener Spray 300ml,Home Care,Jar,Vegan,885.25,2025-05-22,Analyst_B,Flagged
+PRD40965,Whitening Toothpaste 80g,Personal Care,Bottle,Sulfate Free,749.06,2025-01-28,Analyst_C,Validated
+PRD40966,Whitening Toothpaste 80g,Personal Care,Jar,Sulfate Free,300.3,2025-09-26,Analyst_A,Validated
+PRD40967,Hydrating Face Wash 100ml,Personal Care,Pouch,No Added Sugar,1199.26,2025-03-18,Analyst_D,Validated
+PRD40968,Baby Wipes 80ct,Baby Care,Can,Vegan,1163.45,2025-10-27,Analyst_B,Validated
+PRD40969,Dishwashing Liquid 750ml,Home Care,Tube,Cruelty Free,714.33,2025-07-31,Analyst_C,Validated
+PRD40970,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,100% Natural,157.35,2025-01-26,Analyst_C,Validated
+PRD40971,Oats Breakfast Cereal 500g,Food & Beverage,Jar,Paraben Free,394.86,2025-04-08,Analyst_D,Validated
+PRD40972,Green Tea Bags 25ct,Food & Beverage,Box,Cruelty Free,196.19,2025-10-15,Analyst_C,Validated
+PRD40973,Herbal Soap 75g,Personal Care,Sachet,Dermatologically Tested,1177.35,2025-07-23,Analyst_B,Validated
+PRD40974,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,Cruelty Free,1171.8,2025-04-01,Analyst_C,Pending Review
+PRD40975,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Vegan,307.43,2025-05-03,Analyst_C,Pending Review
+PRD40976,Body Lotion 200ml,Home Care,Tube,100% Natural,416.97,2025-07-09,Analyst_A,Validated
+PRD40977,Premium Basmati Rice 5kg,Food & Beverage,Sachet,Paraben Free,591.35,2025-10-16,Analyst_C,Validated
+PRD40978,Hydrating Face Wash 100ml,Personal Care,Can,Paraben Free,1075.03,2025-08-10,Analyst_A,Validated
+PRD40979,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Eco-Friendly Packaging,333.47,2025-04-15,Analyst_B,Validated
+PRD40980,Instant Noodles 70g,Food & Beverage,Bottle,Sulfate Free,9424.05,2025-06-03,Analyst_B,Validated
+PRD40981,Instant Noodles 70g,Food & Beverage,Tube,Dermatologically Tested,705.53,2025-07-15,Analyst_C,Validated
+PRD40982,Oats Breakfast Cereal 500g,Food & Beverage,Box,100% Natural,1127.5,2025-10-01,Analyst_D,Validated
+PRD40983,Hand Sanitizer Gel 100ml,Health & Wellness,Sachet,Dermatologically Tested,800.93,2025-09-07,Analyst_A,Validated
+PRD40984,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Eco-Friendly Packaging,1045.95,2025-06-13,Analyst_B,Validated
+PRD40985,Air Freshener Spray 300ml,Home Care,Bottle,Sulfate Free,359.21,2025-03-06,Analyst_B,Validated
+PRD40986,Premium Basmati Rice 5kg,Food & Beverage,Sachet,100% Natural,966.72,2025-05-07,Analyst_C,Validated
+PRD40987,Green Tea Bags 25ct,Food & Beverage,Tube,Gluten Free,821.01,2025-04-12,Analyst_D,Validated
+PRD40988,Sunscreen SPF50 50ml,Personal Care,Spray Bottle,Gluten Free,166.66,2025-05-07,Analyst_A,Validated
+PRD40989,Fabric Softener 1L,Home Care,Bottle,None Listed,756.75,2025-08-25,Analyst_A,Validated
+PRD40990,Energy Drink 250ml,Food & Beverage,Box,Cruelty Free,202.21,2025-06-29,Analyst_C,Validated
+PRD40991,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,No Added Sugar,202.6,2025-03-28,Analyst_B,Pending Review
+PRD40992,Dishwashing Liquid 750ml,Home Care,Spray Bottle,Cruelty Free,49.37,2025-05-23,Analyst_B,Validated
+PRD40993,Baby Wipes 80ct,Baby Care,Sachet,100% Natural,851.38,2025-08-05,Analyst_C,Validated
+PRD40994,Instant Noodles 70g,Food & Beverage,Pouch,Dermatologically Tested,283.7,2025-02-13,Analyst_B,Validated
+PRD40995,Green Tea Bags 25ct,Food & Beverage,Sachet,100% Natural,753.8,2025-09-26,Analyst_B,Validated
+PRD40996,Body Lotion 200ml,Personal Care,Pouch,Organic,282.14,2025-08-16,Analyst_C,Pending Review
+PRD40997,Greek Yogurt 400g,Food & Beverage,Bottle,Eco-Friendly Packaging,304.94,2025-08-08,Analyst_A,Validated
+PRD40998,Instant Noodles 70g,Food & Beverage,Spray Bottle,None Listed,484.38,2025-02-05,Analyst_D,Pending Review
+PRD40999,Instant Noodles 70g,Food & Beverage,Tube,Organic,153.05,2025-02-10,Analyst_C,Validated
+PRD41000,Anti-Dandruff Shampoo 340ml,Personal Care,Jar,Eco-Friendly Packaging,1114.26,2025-08-02,Analyst_D,Validated
+PRD41001,Dishwashing Liquid 750ml,Home Care,Tube,Gluten Free,443.77,2025-08-06,Analyst_C,Validated
+PRD41002,Hydrating Face Wash 100ml,Personal Care,Box,None Listed,1017.07,2025-08-27,Analyst_D,Validated
+PRD41003,Multi-Surface Cleaner 500ml,Home Care,Pouch,Paraben Free,1004.56,2025-06-20,Analyst_A,Validated
+PRD41004,Whitening Toothpaste 80g,Personal Care,Bottle,Dermatologically Tested,58.98,2025-05-02,Analyst_B,Validated
+PRD41005,Baby Wipes 80ct,Baby Care,Can,Eco-Friendly Packaging,67.24,2025-07-10,Analyst_D,Validated
+PRD41006,Green Tea Bags 25ct,Personal Care,Can,Gluten Free,471.51,2025-04-27,Analyst_A,Pending Review
+PRD41007,Fabric Softener 1L,Personal Care,Box,None Listed,817.44,2025-08-30,Analyst_C,Validated
+PRD41008,Dishwashing Liquid 750ml,Home Care,Jar,Cruelty Free,993.02,2025-09-18,Analyst_B,Pending Review
+PRD41009,Premium Basmati Rice 5kg,Food & Beverage,Jar,None Listed,455.68,2025-04-07,Analyst_D,Pending Review
+PRD41010,Premium Basmati Rice 5kg,Food & Beverage,Sachet,100% Natural,148.7,2025-10-12,Analyst_B,Validated
+PRD41011,Protein Bar 60g,Health & Wellness,Can,Vegan,9764.71,2025-05-15,Analyst_A,Validated
+PRD41012,Whitening Toothpaste 80g,Personal Care,Jar,Cruelty Free,226.77,2025-03-16,Analyst_A,Pending Review
+PRD41013,Body Lotion 200ml,Personal Care,Bottle,Cruelty Free,845.87,2025-04-22,Analyst_B,Validated
+PRD41014,Herbal Soap 75g,Personal Care,Spray Bottle,100% Natural,907.49,2025-09-22,Analyst_A,Pending Review
+PRD41015,Dishwashing Liquid 750ml,Home Care,Spray Bottle,None Listed,520.1,2025-01-24,Analyst_A,Validated
+PRD41016,Protein Bar 60g,Health & Wellness,Box,None Listed,707.21,2025-06-25,Analyst_D,Validated
+PRD41017,Oats Breakfast Cereal 500g,Food & Beverage,Jar,Dermatologically Tested,727.13,2025-06-11,Analyst_C,Validated
+PRD41018,Green Tea Bags 25ct,Food & Beverage,Can,None Listed,1070.53,2025-04-01,Analyst_D,Validated
+PRD41019,Baby Wipes 80ct,Baby Care,Sachet,None Listed,140.67,2025-03-28,Analyst_C,Validated
+PRD41020,Baby Wipes 80ct,Baby Care,Jar,Vegan,409.19,2025-05-13,Analyst_C,Validated
+PRD41021,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,Organic,783.41,2025-07-01,Analyst_C,Validated
+PRD41022,Whitening Toothpaste 80g,Personal Care,Tube,Eco-Friendly Packaging,438.48,2025-02-21,Analyst_C,Validated
+PRD41023,Premium Basmati Rice 5kg,Food & Beverage,Jar,Eco-Friendly Packaging,852.92,2025-04-14,Analyst_B,Validated
+PRD41024,Body Lotion 200ml,Personal Care,Tube,None Listed,595.77,2025-06-20,Analyst_A,Validated
+PRD41025,Whitening Toothpaste 80g,Personal Care,Pouch,Vegan,243.3,2025-01-22,Analyst_D,Pending Review
+PRD41026,Instant Noodles 70g,Food & Beverage,Can,None Listed,273.63,2025-07-05,Analyst_A,Validated
+PRD41027,Oats Breakfast Cereal 500g,Food & Beverage,Tube,Paraben Free,8811.87,2025-06-20,Analyst_C,Flagged
+PRD41028,Greek Yogurt 400g,Food & Beverage,Spray Bottle,Sulfate Free,724.01,2025-05-30,Analyst_A,Flagged
+PRD41029,Greek Yogurt 400g,Food & Beverage,Jar,Paraben Free,88.38,2025-05-27,Analyst_C,Validated
+PRD41030,Baby Wipes 80ct,Health & Wellness,Pouch,100% Natural,967.84,2025-05-07,Analyst_C,Validated
+PRD41031,Hand Sanitizer Gel 100ml,Health & Wellness,Spray Bottle,Eco-Friendly Packaging,6899.26,2025-06-14,Analyst_D,Validated
+PRD41032,Whitening Toothpaste 80g,Personal Care,Pouch,Sulfate Free,505.99,2025-09-11,Analyst_C,Flagged
+PRD41033,Hand Sanitizer Gel 100ml,Health & Wellness,Jar,None Listed,832.93,2025-09-12,Analyst_D,Validated
+PRD41034,Premium Basmati Rice 5kg,Food & Beverage,Jar,Organic,221.4,2025-06-25,Analyst_A,Validated
+PRD41035,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,Gluten Free,853.98,2025-03-31,Analyst_A,Validated
+PRD41036,Instant Noodles 70g,Food & Beverage,Pouch,None Listed,323.41,2025-02-18,Analyst_B,Flagged
+PRD41037,Anti-Dandruff Shampoo 340ml,Personal Care,Pouch,Vegan,68.73,2025-05-24,Analyst_C,Validated
+PRD41038,Body Lotion 200ml,Personal Care,Box,Cruelty Free,6605.02,2025-06-30,Analyst_B,Validated
+PRD41039,Energy Drink 250ml,Food & Beverage,Pouch,Cruelty Free,743.87,2025-02-10,Analyst_A,Validated
+PRD41040,Herbal Soap 75g,Health & Wellness,Jar,None Listed,218.63,2025-07-23,Analyst_D,Flagged
+PRD41041,Green Tea Bags 25ct,Food & Beverage,Sachet,Gluten Free,99.93,2025-05-19,Analyst_D,Validated
+PRD41042,Herbal Soap 75g,Personal Care,Sachet,Vegan,290.62,2025-04-24,Analyst_D,Flagged
+PRD41043,Herbal Soap 75g,Personal Care,Box,None Listed,879.48,2025-08-16,Analyst_C,Validated
+PRD41044,Protein Bar 60g,Health & Wellness,Bottle,No Added Sugar,750.49,2025-08-09,Analyst_B,Validated
+PRD41045,Green Tea Bags 25ct,Food & Beverage,Pouch,No Added Sugar,672.57,2025-08-30,Analyst_A,Validated
+PRD41046,Baby Wipes 80ct,Baby Care,Sachet,Paraben Free,836.61,2025-01-25,Analyst_D,Validated
+PRD41047,Multi-Surface Cleaner 500ml,Home Care,Sachet,Eco-Friendly Packaging,502.03,2025-09-04,Analyst_B,Validated
+PRD41048,Sunscreen SPF50 50ml,Personal Care,Jar,None Listed,716.41,2025-05-21,Analyst_D,Pending Review
+PRD41049,Protein Bar 60g,Health & Wellness,Pouch,None Listed,1187.82,2025-06-24,Analyst_D,Validated
+PRD41050,Body Lotion 200ml,Personal Care,Can,Paraben Free,431.61,2025-05-19,Analyst_D,Validated
+PRD41051,Greek Yogurt 400g,Food & Beverage,Tube,Cruelty Free,101.28,2025-02-22,Analyst_C,Validated
+PRD41052,Cold Pressed Coconut Oil 500ml,Food & Beverage,Jar,Eco-Friendly Packaging,482.76,2025-04-29,Analyst_B,Pending Review
+PRD41053,Sunscreen SPF50 50ml,Personal Care,Tube,Cruelty Free,686.8,2025-06-16,Analyst_A,Validated
+PRD41054,Protein Bar 60g,Health & Wellness,Bottle,Eco-Friendly Packaging,232.44,2025-02-15,Analyst_A,Validated
+PRD41055,Instant Noodles 70g,Food & Beverage,Sachet,Dermatologically Tested,723.78,2025-08-04,Analyst_B,Validated
+PRD41056,Whitening Toothpaste 80g,Personal Care,Spray Bottle,None Listed,1028.17,2025-03-18,Analyst_B,Pending Review
+PRD41057,Hydrating Face Wash 100ml,Personal Care,Jar,Organic,756.95,2025-02-21,Analyst_D,Validated
+PRD41058,Green Tea Bags 25ct,Food & Beverage,Tube,Sulfate Free,1120.73,2025-03-17,Analyst_C,Validated
+PRD41059,Premium Basmati Rice 5kg,Food & Beverage,Spray Bottle,Dermatologically Tested,282.77,2025-04-10,Analyst_D,Validated
+PRD41060,Fabric Softener 1L,Home Care,Tube,100% Natural,635.85,2025-04-17,Analyst_B,Flagged
+PRD41061,Herbal Soap 75g,Personal Care,Tube,Cruelty Free,607.55,2025-01-29,Analyst_D,Validated
+PRD41062,Herbal Soap 75g,Personal Care,Spray Bottle,100% Natural,6394.73,2025-08-24,Analyst_A,Validated
+PRD41063,Sunscreen SPF50 50ml,Personal Care,Bottle,None Listed,176.25,2025-07-11,Analyst_A,Validated
+PRD41064,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,Eco-Friendly Packaging,631.9,2025-08-15,Analyst_D,Validated
+PRD41065,Air Freshener Spray 300ml,Home Care,Bottle,Vegan,763.83,2025-03-05,Analyst_B,Validated
+PRD41066,Hand Sanitizer Gel 100ml,Health & Wellness,Pouch,None Listed,9142.53,2025-06-22,Analyst_B,Validated
+PRD41067,Oats Breakfast Cereal 500g,Food & Beverage,Can,Eco-Friendly Packaging,310.97,2025-06-06,Analyst_B,Validated
+PRD41068,Protein Bar 60g,Health & Wellness,Sachet,Organic,644.46,2025-04-09,Analyst_D,Validated
+PRD41069,Greek Yogurt 400g,Food & Beverage,Box,Gluten Free,1124.41,2025-09-13,Analyst_B,Validated
+PRD41070,Whitening Toothpaste 80g,Personal Care,Jar,Vegan,329.44,2025-09-12,Analyst_A,Validated
+PRD41071,Oats Breakfast Cereal 500g,Baby Care,Spray Bottle,Gluten Free,609.37,2025-05-02,Analyst_D,Validated
+PRD41072,Dishwashing Liquid 750ml,Home Care,Tube,No Added Sugar,1034.03,2025-01-17,Analyst_A,Validated
+PRD41073,Protein Bar 60g,Health & Wellness,Bottle,Sulfate Free,923.91,2025-05-09,Analyst_B,Validated
+PRD41074,Anti-Dandruff Shampoo 340ml,Personal Care,Sachet,Dermatologically Tested,1138.59,2025-01-02,Analyst_D,Validated
+PRD41075,Green Tea Bags 25ct,Food & Beverage,Bottle,Vegan,377.67,2025-01-16,Analyst_D,Validated
+PRD41076,Whitening Toothpaste 80g,Personal Care,Box,Gluten Free,6042.45,2025-03-12,Analyst_C,Validated
+PRD41077,Premium Basmati Rice 5kg,Food & Beverage,Jar,Gluten Free,1023.8,2025-02-15,Analyst_D,Validated
+PRD41078,Instant Noodles 70g,Food & Beverage,Spray Bottle,Cruelty Free,117.83,2025-01-27,Analyst_C,Validated
+PRD41079,Greek Yogurt 400g,Food & Beverage,Box,Dermatologically Tested,498.47,2025-08-30,Analyst_A,Validated
+PRD41080,Protein Bar 60g,Health & Wellness,Spray Bottle,No Added Sugar,5450.75,2025-02-16,Analyst_B,Validated
+PRD41081,Sunscreen SPF50 50ml,Personal Care,Tube,Eco-Friendly Packaging,1096.36,2025-06-05,Analyst_B,Validated
+PRD41082,Hand Sanitizer Gel 100ml,Baby Care,Tube,Cruelty Free,366.22,2025-07-11,Analyst_A,Validated
+PRD41083,Body Lotion 200ml,Personal Care,Jar,Eco-Friendly Packaging,747.85,2025-03-13,Analyst_A,Validated
+PRD41084,Greek Yogurt 400g,Food & Beverage,Jar,Eco-Friendly Packaging,317.59,2025-07-18,Analyst_A,Validated
+PRD41085,Energy Drink 250ml,Food & Beverage,Jar,None Listed,540.14,2025-07-03,Analyst_D,Validated
+PRD41086,Instant Noodles 70g,Food & Beverage,Can,None Listed,292.19,2025-01-18,Analyst_C,Validated
+PRD41087,Greek Yogurt 400g,Food & Beverage,Bottle,100% Natural,1193.02,2025-03-20,Analyst_B,Validated
+PRD41088,Dishwashing Liquid 750ml,Home Care,Bottle,None Listed,755.88,2025-06-30,Analyst_B,Validated
+PRD41089,Premium Basmati Rice 5kg,Food & Beverage,Bottle,None Listed,432.34,2025-03-13,Analyst_C,Flagged
+PRD41090,Oats Breakfast Cereal 500g,Food & Beverage,Can,No Added Sugar,5516.7,2025-09-29,Analyst_B,Flagged
+PRD41091,Green Tea Bags 25ct,Food & Beverage,Pouch,100% Natural,46.72,2025-04-03,Analyst_D,Validated
+PRD41092,Greek Yogurt 400g,Food & Beverage,Box,Dermatologically Tested,1024.55,2025-04-11,Analyst_B,Validated
+PRD41093,Herbal Soap 75g,Personal Care,Tube,Eco-Friendly Packaging,569.92,2025-07-29,Analyst_C,Validated
+PRD41094,Premium Basmati Rice 5kg,Food & Beverage,Pouch,Sulfate Free,990.05,2025-03-07,Analyst_A,Validated
+PRD41095,Whitening Toothpaste 80g,Personal Care,Sachet,Dermatologically Tested,257.25,2025-01-29,Analyst_C,Validated
+PRD41096,Herbal Soap 75g,Personal Care,Box,None Listed,442.42,2025-10-18,Analyst_D,Validated
+PRD41097,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,Sulfate Free,974.6,2025-06-22,Analyst_C,Validated
+PRD41098,Fabric Softener 1L,Home Care,Can,Dermatologically Tested,277.54,2025-04-01,Analyst_A,Validated
+PRD41099,Multi-Surface Cleaner 500ml,Home Care,Tube,Dermatologically Tested,831.19,2025-08-26,Analyst_D,Validated
+PRD41100,Hand Sanitizer Gel 100ml,Health & Wellness,Can,Cruelty Free,197.86,2025-01-17,Analyst_C,Flagged
+PRD41101,Green Tea Bags 25ct,Food & Beverage,Jar,Vegan,636.09,2025-04-13,Analyst_B,Validated
+PRD41102,Air Freshener Spray 300ml,Home Care,Box,Dermatologically Tested,45.32,2025-09-22,Analyst_A,Validated
+PRD41103,Multi-Surface Cleaner 500ml,Home Care,Can,Gluten Free,241.26,2025-08-06,Analyst_A,Validated
+PRD41104,Hydrating Face Wash 100ml,Personal Care,Pouch,Sulfate Free,560.93,2025-05-14,Analyst_A,Validated
+PRD41105,Baby Wipes 80ct,Baby Care,Pouch,Paraben Free,153.3,2025-10-25,Analyst_B,Pending Review
+PRD41106,Whitening Toothpaste 80g,Personal Care,Jar,Vegan,152.21,2025-09-12,Analyst_D,Validated
+PRD41107,Protein Bar 60g,Health & Wellness,Tube,Organic,227.32,2025-03-25,Analyst_D,Validated
+PRD41108,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,Organic,698.15,2025-01-02,Analyst_B,Validated
+PRD41109,Baby Wipes 80ct,Baby Care,Can,None Listed,511.39,2025-02-22,Analyst_D,Validated
+PRD41110,Body Lotion 200ml,Personal Care,Can,Sulfate Free,554.12,2025-10-17,Analyst_C,Validated
+PRD41111,Sunscreen SPF50 50ml,Personal Care,Box,None Listed,570.26,2025-05-14,Analyst_B,Pending Review
+PRD41112,Baby Wipes 80ct,Baby Care,Jar,Eco-Friendly Packaging,387.39,2025-03-27,Analyst_D,Validated
+PRD41113,Baby Wipes 80ct,Baby Care,Box,Vegan,1026.08,2025-03-14,Analyst_B,Validated
+PRD41114,Body Lotion 200ml,Personal Care,Tube,Paraben Free,325.05,2025-07-01,Analyst_B,Validated
+PRD41115,Oats Breakfast Cereal 500g,Food & Beverage,Jar,Gluten Free,531.14,2025-07-24,Analyst_A,Validated
+PRD41116,Greek Yogurt 400g,Food & Beverage,Box,100% Natural,64.95,2025-09-26,Analyst_D,Validated
+PRD41117,Greek Yogurt 400g,Food & Beverage,Jar,Gluten Free,721.85,2025-08-20,Analyst_A,Validated
+PRD41118,Baby Wipes 80ct,Baby Care,Sachet,100% Natural,747.7,2025-09-01,Analyst_B,Validated
+PRD41119,Green Tea Bags 25ct,Food & Beverage,Sachet,Cruelty Free,524.27,2025-09-28,Analyst_C,Pending Review
+PRD41120,Baby Wipes 80ct,Baby Care,Tube,Gluten Free,1109.2,2025-08-16,Analyst_A,Validated
+PRD41121,Protein Bar 60g,Health & Wellness,Pouch,None Listed,692.48,2025-04-30,Analyst_B,Validated
+PRD41122,Whitening Toothpaste 80g,Personal Care,Pouch,Gluten Free,1139.48,2025-08-14,Analyst_A,Validated
+PRD41123,Energy Drink 250ml,Health & Wellness,Jar,None Listed,1123.68,2025-02-13,Analyst_C,Flagged
+PRD41124,Body Lotion 200ml,Personal Care,Spray Bottle,Vegan,1018.03,2025-03-21,Analyst_C,Validated
+PRD41125,Herbal Soap 75g,Personal Care,Can,None Listed,420.98,2025-06-15,Analyst_C,Pending Review
+PRD41126,Anti-Dandruff Shampoo 340ml,Personal Care,Bottle,Vegan,497.37,2025-01-28,Analyst_A,Validated
+PRD41127,Herbal Soap 75g,Personal Care,Spray Bottle,100% Natural,1053.91,2025-10-10,Analyst_D,Validated
+PRD41128,Fabric Softener 1L,Food & Beverage,Jar,None Listed,343.11,2025-06-18,Analyst_D,Pending Review
+PRD41129,Instant Noodles 70g,Food & Beverage,Bottle,No Added Sugar,412.91,2025-04-15,Analyst_D,Validated
+PRD41130,Hand Sanitizer Gel 100ml,Health & Wellness,Sachet,Organic,916.2,2025-04-01,Analyst_D,Pending Review
+PRD41131,Protein Bar 60g,Health & Wellness,Tube,Organic,976.17,2025-06-19,Analyst_B,Validated
+PRD41132,Whitening Toothpaste 80g,Personal Care,Bottle,No Added Sugar,1049.69,2025-09-11,Analyst_C,Validated
+PRD41133,Premium Basmati Rice 5kg,Food & Beverage,Box,Sulfate Free,1105.95,2025-01-30,Analyst_A,Pending Review
+PRD41134,Energy Drink 250ml,Food & Beverage,Pouch,Gluten Free,689.32,2025-02-01,Analyst_D,Flagged
+PRD41135,Air Freshener Spray 300ml,Home Care,Bottle,Eco-Friendly Packaging,1016.2,2025-03-02,Analyst_A,Validated
+PRD41136,Hydrating Face Wash 100ml,Personal Care,Spray Bottle,Gluten Free,558.68,2025-07-13,Analyst_C,Validated
+PRD41137,Multi-Surface Cleaner 500ml,Home Care,Tube,Vegan,870.59,2025-08-21,Analyst_A,Validated
+PRD41138,Herbal Soap 75g,Personal Care,Box,None Listed,391.81,2025-02-23,Analyst_A,Validated
+PRD41139,Whitening Toothpaste 80g,Personal Care,Tube,Dermatologically Tested,1014.62,2025-08-18,Analyst_B,Validated
+PRD41140,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,Organic,1195.09,2025-06-24,Analyst_A,Validated
+PRD41141,Herbal Soap 75g,Personal Care,Bottle,Sulfate Free,416.72,2025-05-16,Analyst_D,Validated
+PRD41142,Multi-Surface Cleaner 500ml,Home Care,Jar,Dermatologically Tested,1106.43,2025-03-01,Analyst_D,Validated
+PRD41143,Herbal Soap 75g,Personal Care,Bottle,Gluten Free,656.41,2025-05-15,Analyst_B,Validated
+PRD41144,Baby Wipes 80ct,Baby Care,Spray Bottle,Gluten Free,55.73,2025-09-26,Analyst_D,Flagged
+PRD41145,Hydrating Face Wash 100ml,Personal Care,Sachet,Cruelty Free,730.42,2025-08-12,Analyst_D,Validated
+PRD41146,Dishwashing Liquid 750ml,Home Care,Sachet,Dermatologically Tested,767.04,2025-01-08,Analyst_D,Validated
+PRD41147,Premium Basmati Rice 5kg,Food & Beverage,Box,None Listed,1139.44,2025-05-12,Analyst_B,Validated
+PRD41148,Sunscreen SPF50 50ml,Personal Care,Bottle,Sulfate Free,117.74,2025-09-23,Analyst_D,Validated
+PRD41149,Hand Sanitizer Gel 100ml,Health & Wellness,Pouch,Gluten Free,331.22,2025-09-18,Analyst_D,Validated
+PRD41150,Greek Yogurt 400g,Health & Wellness,Box,Vegan,986.99,2025-03-19,Analyst_A,Validated
+PRD41151,Herbal Soap 75g,Personal Care,Pouch,No Added Sugar,1195.17,2025-08-08,Analyst_D,Flagged
+PRD41152,Oats Breakfast Cereal 500g,Home Care,Box,Organic,657.64,2025-03-25,Analyst_D,Validated
+PRD41153,Anti-Dandruff Shampoo 340ml,Personal Care,Tube,Organic,40.67,2025-02-12,Analyst_A,Flagged
+PRD41154,Herbal Soap 75g,Personal Care,Jar,Paraben Free,1041.92,2025-07-02,Analyst_C,Validated
+PRD41155,Hydrating Face Wash 100ml,Personal Care,Sachet,None Listed,1177.2,2025-01-15,Analyst_B,Validated
+PRD41156,Dishwashing Liquid 750ml,Home Care,Sachet,No Added Sugar,1050.38,2025-10-13,Analyst_C,Validated
+PRD41157,Sunscreen SPF50 50ml,Personal Care,Can,Dermatologically Tested,100.59,2025-08-20,Analyst_D,Validated
+PRD41158,Protein Bar 60g,Health & Wellness,Jar,Gluten Free,947.79,2025-01-26,Analyst_D,Flagged
+PRD41159,Anti-Dandruff Shampoo 340ml,Personal Care,Spray Bottle,Dermatologically Tested,639.46,2025-02-13,Analyst_B,Validated
+PRD41160,Dishwashing Liquid 750ml,Home Care,Sachet,Eco-Friendly Packaging,1107.98,2025-05-24,Analyst_D,Validated
+PRD41161,Whitening Toothpaste 80g,Personal Care,Pouch,Gluten Free,605.42,2025-03-05,Analyst_B,Validated
+PRD41162,Protein Bar 60g,Health & Wellness,Can,100% Natural,334.54,2025-08-25,Analyst_A,Validated
+PRD41163,Energy Drink 250ml,Food & Beverage,Can,Gluten Free,751.35,2025-02-24,Analyst_D,Validated
+PRD41164,Air Freshener Spray 300ml,Home Care,Pouch,None Listed,542.55,2025-07-28,Analyst_D,Validated
+PRD41165,Fabric Softener 1L,Home Care,Can,Eco-Friendly Packaging,7786.85,2025-09-09,Analyst_C,Validated
+PRD41166,Air Freshener Spray 300ml,Home Care,Can,No Added Sugar,781.92,2025-06-13,Analyst_B,Pending Review
+PRD41167,Hand Sanitizer Gel 100ml,Health & Wellness,Tube,Eco-Friendly Packaging,694.19,2025-06-25,Analyst_C,Validated
+PRD41168,Hand Sanitizer Gel 100ml,Health & Wellness,Box,Sulfate Free,1139.91,2025-01-11,Analyst_C,Validated
+PRD41169,Greek Yogurt 400g,Food & Beverage,Can,Dermatologically Tested,697.78,2025-05-09,Analyst_B,Validated
+PRD41170,Green Tea Bags 25ct,Food & Beverage,Bottle,None Listed,1081.99,2025-05-15,Analyst_D,Validated
+PRD41171,Multi-Surface Cleaner 500ml,Home Care,Jar,Cruelty Free,1035.43,2025-03-08,Analyst_D,Validated
+PRD41172,Energy Drink 250ml,Food & Beverage,Can,None Listed,9209.24,2025-05-26,Analyst_D,Validated
+PRD41173,Herbal Soap 75g,Personal Care,Pouch,None Listed,1167.42,2025-01-06,Analyst_D,Validated
+PRD41174,Body Lotion 200ml,Personal Care,Pouch,100% Natural,1033.35,2025-10-06,Analyst_C,Validated
+PRD41175,Cold Pressed Coconut Oil 500ml,Food & Beverage,Box,Cruelty Free,989.06,2025-09-17,Analyst_A,Validated
+PRD41176,Premium Basmati Rice 5kg,Food & Beverage,Pouch,Organic,909.68,2025-06-23,Analyst_B,Pending Review
+PRD41177,Anti-Dandruff Shampoo 340ml,Personal Care,Can,Cruelty Free,147.5,2025-07-11,Analyst_C,Validated
+PRD41178,Hand Sanitizer Gel 100ml,Health & Wellness,Spray Bottle,Vegan,1147.32,2025-07-15,Analyst_D,Validated
+PRD41179,Greek Yogurt 400g,Food & Beverage,Tube,Organic,1007.56,2025-07-13,Analyst_B,Validated
+PRD41180,Baby Wipes 80ct,Health & Wellness,Sachet,Eco-Friendly Packaging,821.43,2025-10-01,Analyst_D,Validated
+PRD41181,Air Freshener Spray 300ml,Home Care,Sachet,Paraben Free,75.3,2025-03-03,Analyst_A,Validated
+PRD41182,Hydrating Face Wash 100ml,Personal Care,Sachet,Vegan,965.12,2025-01-17,Analyst_A,Pending Review
+PRD41183,Protein Bar 60g,Health & Wellness,Pouch,100% Natural,464.01,2025-01-05,Analyst_A,Flagged
+PRD41184,Air Freshener Spray 300ml,Home Care,Jar,Vegan,208.59,2025-08-08,Analyst_A,Validated
+PRD41185,Sunscreen SPF50 50ml,Personal Care,Tube,Paraben Free,709.54,2025-10-27,Analyst_D,Validated
+PRD41186,Baby Wipes 80ct,Baby Care,Jar,Gluten Free,1175.21,2025-09-13,Analyst_B,Validated
+PRD41187,Oats Breakfast Cereal 500g,Food & Beverage,Tube,None Listed,824.24,2025-07-20,Analyst_B,Validated
+PRD41188,Multi-Surface Cleaner 500ml,Home Care,Can,Eco-Friendly Packaging,9730.67,2025-02-14,Analyst_D,Validated
+PRD41189,Herbal Soap 75g,Personal Care,Spray Bottle,Paraben Free,917.19,2025-02-11,Analyst_C,Validated
+PRD41190,Fabric Softener 1L,Food & Beverage,Bottle,Vegan,73.92,2025-04-30,Analyst_C,Validated
+PRD41191,Anti-Dandruff Shampoo 340ml,Personal Care,Can,No Added Sugar,1083.0,2025-01-18,Analyst_A,Validated
+PRD41192,Baby Wipes 80ct,Baby Care,Can,None Listed,523.12,2025-07-05,Analyst_A,Validated
+PRD41193,Premium Basmati Rice 5kg,Food & Beverage,Box,Organic,269.66,2025-02-08,Analyst_C,Validated
+PRD41194,Energy Drink 250ml,Food & Beverage,Sachet,100% Natural,749.11,2025-03-20,Analyst_C,Pending Review
+PRD41195,Whitening Toothpaste 80g,Personal Care,Spray Bottle,Dermatologically Tested,128.9,2025-04-28,Analyst_D,Validated
+PRD41196,Anti-Dandruff Shampoo 340ml,Personal Care,Spray Bottle,Organic,547.61,2025-09-09,Analyst_C,Validated
+PRD41197,Protein Bar 60g,Health & Wellness,Pouch,Organic,172.37,2025-03-09,Analyst_A,Validated
+PRD41198,Whitening Toothpaste 80g,Home Care,Sachet,Sulfate Free,362.41,2025-07-02,Analyst_C,Validated
+PRD41199,Dishwashing Liquid 750ml,Home Care,Box,100% Natural,108.62,2025-06-28,Analyst_B,Validated
+PRD50000,OATS BREAKFAST CEREAL 500G,Food & Beverage,Sachet,Gluten Free,161.64,2025-08-04,Analyst_B,Pending Review
+PRD50001,HERBAL SOAP 75G,Personal Care,Tube,Gluten Free,499.03,2025-02-08,Analyst_B,Flagged
+PRD50002,SUNSCREEN SPF50 50ML,Personal Care,Box,Cruelty Free,1090.47,2025-09-26,Analyst_C,Validated
+PRD50003,BODY LOTION 200ML,Personal Care,Can,Organic,81.29,2025-03-01,Analyst_A,Validated
+PRD50004,PREMIUM BASMATI RICE 5KG,Food & Beverage,Spray Bottle,Eco-Friendly Packaging,301.52,2025-07-23,Analyst_C,Validated
+PRD50005,ENERGY DRINK 250ML,Food & Beverage,Tube,None Listed,519.06,2025-03-15,Analyst_A,Validated
+PRD50006,OATS BREAKFAST CEREAL 500G,Food & Beverage,Tube,Gluten Free,592.78,2025-01-27,Analyst_D,Flagged
+PRD50007,BODY LOTION 200ML,Personal Care,Spray Bottle,None Listed,236.94,2025-09-28,Analyst_C,Validated
+PRD50008,BABY WIPES 80CT,Baby Care,Box,Eco-Friendly Packaging,551.61,2025-06-09,Analyst_D,Validated
+PRD50009,MULTI-SURFACE CLEANER 500ML,Home Care,Pouch,100% Natural,179.24,2025-09-03,Analyst_B,Validated
+PRD50010,SUNSCREEN SPF50 50ML,Personal Care,Pouch,Cruelty Free,520.95,2025-01-03,Analyst_C,Flagged
+PRD50011,ANTI-DANDRUFF SHAMPOO 340ML,Personal Care,Pouch,Sulfate Free,475.25,2025-04-20,Analyst_D,Validated
+PRD50012,ANTI-DANDRUFF SHAMPOO 340ML,Personal Care,Pouch,100% Natural,583.11,2025-08-19,Analyst_A,Validated
+PRD50013,BABY WIPES 80CT,Baby Care,Sachet,No Added Sugar,1156.44,2025-03-04,Analyst_D,Validated
+PRD50014,HAND SANITIZER GEL 100ML,Health & Wellness,Jar,None Listed,984.66,2025-04-02,Analyst_D,Validated
